@@ -1,8 +1,6 @@
 import type { SupportContent } from "./types";
 
 export const jp: SupportContent = {
-  lang: "ja",
-  label: "日本語",
   metaTitle: "Kava — サポート",
   description: "Google Drive、OneDrive、Dropbox などのライブラリ接続、オフライン読書、表紙の管理、データの削除に関する Kava のヘルプです。",
   heading: "サポート",
@@ -71,5 +69,4 @@ export const jp: SupportContent = {
     microsoft: "Microsoft アカウントのアプリの許可を管理",
     dropbox: "Dropbox の接続済みアプリを管理",
   },
-  languageLabel: "言語",
 };

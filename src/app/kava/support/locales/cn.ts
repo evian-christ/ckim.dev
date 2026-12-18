@@ -1,8 +1,6 @@
 import type { SupportContent } from "./types";
 
 export const cn: SupportContent = {
-  lang: "zh-Hans",
-  label: "简体中文",
   metaTitle: "Kava — 支持",
   description: "Kava 帮助：连接 Google Drive、OneDrive、Dropbox 等书库，离线阅读，管理封面以及删除数据。",
   heading: "支持",
@@ -71,5 +69,4 @@ export const cn: SupportContent = {
     microsoft: "管理 Microsoft 账户应用权限",
     dropbox: "管理 Dropbox 已关联应用",
   },
-  languageLabel: "语言",
 };

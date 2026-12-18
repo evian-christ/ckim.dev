@@ -1,8 +1,6 @@
 import type { SupportContent } from "./types";
 
 export const fr: SupportContent = {
-  lang: "fr",
-  label: "Français",
   metaTitle: "Kava — Assistance",
   description: "Aide pour connecter Google Drive, OneDrive, Dropbox et d’autres bibliothèques Kava, lire hors ligne, gérer les couvertures et supprimer des données.",
   heading: "Assistance",
@@ -71,5 +69,4 @@ export const fr: SupportContent = {
     microsoft: "Gérer les autorisations d’apps du compte Microsoft",
     dropbox: "Gérer les applications connectées à Dropbox",
   },
-  languageLabel: "Langue",
 };

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { HeaderNav } from "./header-nav";
 
 export default function KavaLayout({ children }: { children: React.ReactNode }) {
   return (
@@ -9,10 +10,7 @@ export default function KavaLayout({ children }: { children: React.ReactNode }) 
       <div className="mx-auto max-w-3xl px-6 sm:px-10">
         <header className="flex flex-wrap items-center justify-between gap-5 py-7">
           <Link href="/kava/" className="text-xl font-semibold">Kava</Link>
-          <nav aria-label="Kava" className="flex flex-wrap gap-5 text-sm">
-            <Link href="/kava/privacy/" className="underline">Privacy</Link>
-            <Link href="/kava/support/" className="underline">Support</Link>
-          </nav>
+          <HeaderNav />
         </header>
         <main id="content" className="py-8 sm:py-10">{children}</main>
         <footer className="flex flex-wrap justify-between gap-4 py-8 text-sm">

@@ -1,8 +1,6 @@
 import type { SupportContent } from "./types";
 
 export const kr: SupportContent = {
-  lang: "ko",
-  label: "한국어",
   metaTitle: "Kava — 지원",
   description: "Google Drive, OneDrive, Dropbox 등 Kava 라이브러리 연결, 오프라인 읽기, 표지 관리, 데이터 삭제에 관한 도움말입니다.",
   heading: "지원",
@@ -71,5 +69,4 @@ export const kr: SupportContent = {
     microsoft: "Microsoft 계정 앱 권한 관리",
     dropbox: "Dropbox 연결된 앱 관리",
   },
-  languageLabel: "언어",
 };

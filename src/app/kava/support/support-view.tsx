@@ -1,21 +1,13 @@
-import Link from "next/link";
 import { DocumentBody } from "../document";
-import { supportCodes, supportContent, supportPath, type SupportCode } from "./locales";
+import { LanguageSwitcher } from "../language-switcher";
+import { locales, type LocaleCode } from "../locales";
+import { supportContent } from "./locales";
 
-export function SupportView({ code }: { code: SupportCode }) {
+export function SupportView({ code }: { code: LocaleCode }) {
   const content = supportContent[code];
   return (
-    <div lang={content.lang}>
-      <nav aria-label={content.languageLabel} className="mb-8 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-        {supportCodes.map((other) => {
-          const item = supportContent[other];
-          return other === code ? (
-            <span key={other} lang={item.lang} aria-current="page" className="font-semibold">{item.label}</span>
-          ) : (
-            <Link key={other} href={supportPath(other)} lang={item.lang} hrefLang={item.lang} className="underline">{item.label}</Link>
-          );
-        })}
-      </nav>
+    <div lang={locales[code].lang}>
+      <LanguageSwitcher page="support" code={code} />
       <div className="mb-8 space-y-4">
         <h1 className="text-3xl font-semibold">{content.heading}</h1>
       </div>
