@@ -2,18 +2,18 @@ import type { SupportContent } from "./types";
 
 export const de: SupportContent = {
   metaTitle: "Kava — Support",
-  description: "Hilfe zum Verbinden von Google Drive, OneDrive, Dropbox und anderen Kava-Bibliotheken, zum Offline-Lesen, zu Covern und zum Löschen von Daten.",
+  description: "Hilfe zum Verbinden von OneDrive, Dropbox und anderen Kava-Bibliotheken, zum Offline-Lesen, zu Covern und zum Löschen von Daten.",
   heading: "Support",
   intro: "Hilfe zum Verbinden deiner Bibliotheken und zum Lesen deiner eigenen Bücher mit Kava. Welche Funktionen verfügbar sind, hängt von App-Version und Plattform ab.",
   sections: [
     {
       title: "Wie verbinde ich eine Cloud-Bibliothek?",
-      paragraphs: ["Öffne, sofern verfügbar, die Verbindungseinstellungen von Kava, füge eine Verbindung hinzu und wähle Google Drive, OneDrive oder Dropbox. Melde dich auf der Autorisierungsseite des Anbieters an, erlaube den Dateizugriff, wähle deinen vorhandenen Bibliotheksordner und verbinde ihn. Kava listet unterstützte Bücher in diesem Ordner und seinen unterstützten Unterordnern auf. Du brauchst kein Kava-Konto und keinen eigenen Buchserver. Die angeforderte Berechtigung kann mehr von deinem Cloud-Konto umfassen als den in Kava angezeigten Ordner; den genauen Umfang je Anbieter findest du in der Datenschutzerklärung. Kava nutzt Leseberechtigungen und lädt Originale weder hoch noch bearbeitet oder löscht es sie."],
+      paragraphs: ["Öffne, sofern verfügbar, die Verbindungseinstellungen von Kava, füge eine Verbindung hinzu und wähle OneDrive oder Dropbox. Melde dich auf der Autorisierungsseite des Anbieters an, erlaube den Dateizugriff, wähle deinen vorhandenen Bibliotheksordner und verbinde ihn. Kava listet unterstützte Bücher in diesem Ordner und seinen unterstützten Unterordnern auf. Du brauchst kein Kava-Konto und keinen eigenen Buchserver. Die angeforderte Berechtigung kann mehr von deinem Cloud-Konto umfassen als den in Kava angezeigten Ordner; den genauen Umfang je Anbieter findest du in der Datenschutzerklärung. Kava nutzt Leseberechtigungen und lädt Originale weder hoch noch bearbeitet oder löscht es sie."],
     },
     {
       title: "Welche Konten und Ordner werden unterstützt?",
       paragraphs: [
-        "Google Drive: Ordner in „Meine Ablage“ und jeweils ein Google-Konto. Mehrere Ordner dieses Kontos unterliegen den Verbindungslimits von Kava. Geteilte Ablagen von Workspace, Drive-Verknüpfungen und Google Docs gehören nicht zur aktuellen Bibliotheksunterstützung.",
+        "Google Drive: Kava verbindet sich nicht mehr direkt mit Google Drive. Wird Google Drive in der App „Dateien“ als Speicherort angezeigt, kannst du unterstützte Buchdateien weiterhin von dort importieren.",
         "OneDrive: persönliche Microsoft-Konten, derzeit im Test auf iPhone und iPad. Geschäfts-, Schul- und Unikonten sowie SharePoint-Bibliotheken werden nicht unterstützt. Die OneDrive-Anmeldung ist in Kava für Mac derzeit nicht verfügbar.",
         "Dropbox: vorhandene Ordner in deinem persönlichen Bereich. Teambereiche und Teamverwaltung von Dropbox Business sind nicht enthalten. Wo unterstützt, gelten für mehrere Konten und Ordner die Verbindungs- und Pro-Limits von Kava.",
       ],
@@ -21,7 +21,7 @@ export const de: SupportContent = {
     {
       title: "Eine Verbindung fehlt oder die Anmeldung wurde nicht abgeschlossen",
       paragraphs: [
-        "Cloud-Verbindungen befinden sich im Test und erscheinen möglicherweise nicht in deiner installierten Version oder auf jeder Plattform. Auch die App-Prüfung beim Anbieter, Zugriffsbeschränkungen im Entwicklungsmodus oder Kontoeinschränkungen können die Anmeldung beeinflussen. Diese Website kündigt keine öffentliche Freigabe oder Veröffentlichung durch Google, Microsoft oder Dropbox an.",
+        "Cloud-Verbindungen befinden sich im Test und erscheinen möglicherweise nicht in deiner installierten Version oder auf jeder Plattform. Auch die App-Prüfung beim Anbieter, Zugriffsbeschränkungen im Entwicklungsmodus oder Kontoeinschränkungen können die Anmeldung beeinflussen. Diese Website kündigt keine öffentliche Freigabe oder Veröffentlichung durch Microsoft oder Dropbox an.",
         "Wenn du die Anmeldung abgebrochen hast, kehre zu Kava zurück und versuche es erneut. Ist der Zugriff abgelaufen oder wurde er widerrufen, melde dich mit demselben Konto erneut an. Wähle für OneDrive ein persönliches Microsoft-Konto. Zeigt der Anbieter eine Warnung zu einer nicht verifizierten App an oder blockiert die Anmeldung, wende dich mit der angezeigten Meldung an den Support. Gib niemals Anmeldecodes, Passwörter oder Tokens weiter.",
       ],
     },
@@ -39,13 +39,13 @@ export const de: SupportContent = {
     },
     {
       title: "Welche Dateien kann ich lesen?",
-      paragraphs: ["Die Leseansichten von Kava unterstützen CBZ, ZIP, CBR, RAR, PDF, EPUB und TXT. Wähle über die Hinzufügen-/Importfunktion der Dateibibliothek Bücher oder einen Ordner aus, oder öffne unterstützte Bücher aus einer verbundenen Bibliothek. Passwort- oder DRM-geschützte, beschädigte oder ungewöhnliche Archivvarianten lassen sich möglicherweise nicht öffnen. Halte genug freien Speicher für die Originaldatei und temporäre Lesedaten bereit. Das Verbinden eines Cloud-Ordners macht Google Docs oder andere cloudeigene Dokumente nicht zu unterstützten Buchdateien."],
+      paragraphs: ["Die Leseansichten von Kava unterstützen CBZ, ZIP, CBR, RAR, PDF, EPUB und TXT. Wähle über die Hinzufügen-/Importfunktion der Dateibibliothek Bücher oder einen Ordner aus, oder öffne unterstützte Bücher aus einer verbundenen Bibliothek. Passwort- oder DRM-geschützte, beschädigte oder ungewöhnliche Archivvarianten lassen sich möglicherweise nicht öffnen. Halte genug freien Speicher für die Originaldatei und temporäre Lesedaten bereit. Das Verbinden eines Cloud-Ordners macht cloudeigene Dokumente nicht zu unterstützten Buchdateien."],
     },
     {
       title: "Wie trenne ich eine Verbindung oder lösche Daten?",
       paragraphs: [
         "Entferne eine gespeicherte Bibliothek in den Verbindungseinstellungen von Kava. Heruntergeladene Kopien entfernst du in der Downloadverwaltung, importierte Dateien über „Dateien verwalten“ und Cover-Caches in den Cache-Einstellungen. Das sind getrennte Schritte: Das Entfernen einer Verbindung löscht heruntergeladene Kopien nicht automatisch und widerruft nicht die Autorisierung beim Anbieter. Entfernst du die letzte Verbindung eines Kontos, werden dessen lokale Anmeldedaten gelöscht; ist es nicht die letzte, können andere Verbindungen das Konto weiter nutzen.",
-        "Google: Entferne Kava in den Drittanbieterverbindungen deines Google-Kontos. Microsoft: Entferne Kava in der App-Berechtigungsverwaltung deines persönlichen Microsoft-Kontos. Dropbox: Trenne Kava unter „Verbundene Apps“ in den Dropbox-Kontoeinstellungen. Direkte Links findest du unten. Ein Widerruf beendet künftige autorisierte Zugriffe, löscht aber keine vorhandenen Downloads. Das Löschen lokaler Kopien ändert nichts an den Originalen in Google Drive, OneDrive, Dropbox oder auf einem verbundenen Server.",
+        "Google: Wenn du Google Drive in einer früheren Version verbunden hast, entferne Kava in den Drittanbieterverbindungen deines Google-Kontos. Microsoft: Entferne Kava in der App-Berechtigungsverwaltung deines persönlichen Microsoft-Kontos. Dropbox: Trenne Kava unter „Verbundene Apps“ in den Dropbox-Kontoeinstellungen. Direkte Links findest du unten. Ein Widerruf beendet künftige autorisierte Zugriffe, löscht aber keine vorhandenen Downloads. Das Löschen lokaler Kopien ändert nichts an den Originalen in OneDrive, Dropbox oder auf einem verbundenen Server.",
       ],
     },
     {

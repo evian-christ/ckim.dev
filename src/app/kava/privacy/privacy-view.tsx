@@ -5,7 +5,7 @@ import { supportContent } from "../support/locales";
 import { privacyContent } from "./locales";
 
 /** Shared by every language. Update it together with the policy text. */
-const effectiveDate = "2026-12-17";
+const effectiveDate = "2026-12-19";
 
 export function PrivacyView({ code }: { code: LocaleCode }) {
   const content = privacyContent[code];

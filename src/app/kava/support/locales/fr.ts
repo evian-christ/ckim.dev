@@ -2,18 +2,18 @@ import type { SupportContent } from "./types";
 
 export const fr: SupportContent = {
   metaTitle: "Kava — Assistance",
-  description: "Aide pour connecter Google Drive, OneDrive, Dropbox et d’autres bibliothèques Kava, lire hors ligne, gérer les couvertures et supprimer des données.",
+  description: "Aide pour connecter OneDrive, Dropbox et d’autres bibliothèques Kava, lire hors ligne, gérer les couvertures et supprimer des données.",
   heading: "Assistance",
   intro: "De l’aide pour connecter vos bibliothèques et lire vos propres livres avec Kava. La disponibilité des fonctionnalités dépend de la version de l’app et de la plateforme.",
   sections: [
     {
       title: "Comment connecter une bibliothèque dans le cloud ?",
-      paragraphs: ["Lorsque c’est disponible, ouvrez les réglages de connexion de Kava, ajoutez une connexion et choisissez Google Drive, OneDrive ou Dropbox. Connectez-vous sur l’écran d’autorisation du fournisseur, autorisez l’accès aux fichiers, choisissez votre dossier de bibliothèque existant et connectez-le. Kava affiche les livres pris en charge de ce dossier et de ses sous-dossiers pris en charge. Vous n’avez besoin ni d’un compte Kava ni d’un serveur de livres distinct. L’autorisation demandée peut couvrir une plus grande partie de votre compte cloud que le dossier affiché dans Kava ; consultez la politique de confidentialité pour la portée propre à chaque fournisseur. Kava utilise des autorisations de lecture et n’envoie, ne modifie ni ne supprime jamais les originaux."],
+      paragraphs: ["Lorsque c’est disponible, ouvrez les réglages de connexion de Kava, ajoutez une connexion et choisissez OneDrive ou Dropbox. Connectez-vous sur l’écran d’autorisation du fournisseur, autorisez l’accès aux fichiers, choisissez votre dossier de bibliothèque existant et connectez-le. Kava affiche les livres pris en charge de ce dossier et de ses sous-dossiers pris en charge. Vous n’avez besoin ni d’un compte Kava ni d’un serveur de livres distinct. L’autorisation demandée peut couvrir une plus grande partie de votre compte cloud que le dossier affiché dans Kava ; consultez la politique de confidentialité pour la portée propre à chaque fournisseur. Kava utilise des autorisations de lecture et n’envoie, ne modifie ni ne supprime jamais les originaux."],
     },
     {
       title: "Quels comptes et dossiers sont pris en charge ?",
       paragraphs: [
-        "Google Drive : dossiers de Mon Drive, avec un seul compte Google à la fois. Plusieurs dossiers de ce compte sont soumis aux limites de connexion de Kava. Les Drive partagés de Workspace, les raccourcis Drive et les fichiers Google Docs ne font pas partie de la prise en charge actuelle.",
+        "Google Drive : Kava ne se connecte plus directement à Google Drive. Si Google Drive apparaît comme emplacement dans l’app Fichiers, vous pouvez toujours importer depuis cet emplacement des fichiers de livres pris en charge.",
         "OneDrive : comptes Microsoft personnels, actuellement en test sur iPhone et iPad. Les comptes professionnels ou scolaires et les bibliothèques SharePoint ne sont pas pris en charge. La connexion OneDrive n’est pas disponible pour l’instant dans Kava pour Mac.",
         "Dropbox : dossiers existants de votre espace personnel. Les espaces d’équipe et l’administration d’équipe de Dropbox Business ne sont pas inclus. Lorsque c’est pris en charge, plusieurs comptes et dossiers suivent les limites de connexion et de Pro de Kava.",
       ],
@@ -21,7 +21,7 @@ export const fr: SupportContent = {
     {
       title: "Une connexion manque ou la connexion au compte n’a pas abouti",
       paragraphs: [
-        "Les connexions cloud sont en test et peuvent ne pas apparaître dans la version installée ou sur toutes les plateformes. La vérification de l’app par le fournisseur, les restrictions d’accès en mode développement ou les limitations du compte peuvent aussi empêcher la connexion. Ce site n’annonce aucune approbation ni publication officielle par Google, Microsoft ou Dropbox.",
+        "Les connexions cloud sont en test et peuvent ne pas apparaître dans la version installée ou sur toutes les plateformes. La vérification de l’app par le fournisseur, les restrictions d’accès en mode développement ou les limitations du compte peuvent aussi empêcher la connexion. Ce site n’annonce aucune approbation ni publication officielle par Microsoft ou Dropbox.",
         "Si vous avez annulé la connexion, revenez dans Kava et réessayez. Si l’accès a expiré ou a été révoqué, reconnectez-vous avec le même compte. Pour OneDrive, choisissez un compte Microsoft personnel. Si le fournisseur affiche un avertissement d’app non vérifiée ou bloque la connexion, écrivez à l’adresse d’assistance en indiquant le message affiché. Ne partagez jamais un code de connexion, un mot de passe ou un jeton.",
       ],
     },
@@ -39,13 +39,13 @@ export const fr: SupportContent = {
     },
     {
       title: "Quels fichiers puis-je lire ?",
-      paragraphs: ["Les lecteurs de Kava prennent en charge CBZ, ZIP, CBR, RAR, PDF, EPUB et TXT. Utilisez l’action d’ajout/import de la bibliothèque de fichiers pour choisir des livres ou un dossier, ou ouvrez des livres pris en charge depuis une bibliothèque connectée. Les fichiers protégés par mot de passe ou par DRM, endommagés ou utilisant des variantes d’archive inhabituelles peuvent ne pas s’ouvrir. Gardez assez d’espace libre pour le fichier original et les données de lecture temporaires. Connecter un dossier cloud ne transforme pas les fichiers Google Docs ou d’autres documents natifs du cloud en livres pris en charge."],
+      paragraphs: ["Les lecteurs de Kava prennent en charge CBZ, ZIP, CBR, RAR, PDF, EPUB et TXT. Utilisez l’action d’ajout/import de la bibliothèque de fichiers pour choisir des livres ou un dossier, ou ouvrez des livres pris en charge depuis une bibliothèque connectée. Les fichiers protégés par mot de passe ou par DRM, endommagés ou utilisant des variantes d’archive inhabituelles peuvent ne pas s’ouvrir. Gardez assez d’espace libre pour le fichier original et les données de lecture temporaires. Connecter un dossier cloud ne transforme pas les documents natifs du cloud en livres pris en charge."],
     },
     {
       title: "Comment me déconnecter ou supprimer des données ?",
       paragraphs: [
         "Supprimez une bibliothèque enregistrée dans les réglages de connexion de Kava. Supprimez les copies téléchargées dans la gestion des téléchargements, les fichiers importés via Gérer les fichiers et les caches de couvertures dans les Réglages du cache. Ce sont des actions distinctes : supprimer une connexion n’efface pas automatiquement les copies téléchargées et ne révoque pas l’autorisation accordée au fournisseur. Supprimer la dernière connexion d’un compte efface ses informations de connexion locales ; si ce n’est pas la dernière, d’autres connexions peuvent continuer à utiliser ce compte.",
-        "Google : retirez Kava des connexions tierces de votre compte Google. Microsoft : retirez Kava dans la gestion des autorisations d’apps de votre compte Microsoft personnel. Dropbox : déconnectez Kava dans Applications connectées, dans les paramètres de votre compte Dropbox. Les liens directs se trouvent ci-dessous. Révoquer l’autorisation empêche tout accès futur, mais n’efface pas les téléchargements existants. Supprimer les copies locales ne modifie pas les originaux dans Google Drive, OneDrive, Dropbox ou sur un serveur connecté.",
+        "Google : si vous avez connecté Google Drive dans une version antérieure, retirez Kava des connexions tierces de votre compte Google. Microsoft : retirez Kava dans la gestion des autorisations d’apps de votre compte Microsoft personnel. Dropbox : déconnectez Kava dans Applications connectées, dans les paramètres de votre compte Dropbox. Les liens directs se trouvent ci-dessous. Révoquer l’autorisation empêche tout accès futur, mais n’efface pas les téléchargements existants. Supprimer les copies locales ne modifie pas les originaux dans OneDrive, Dropbox ou sur un serveur connecté.",
       ],
     },
     {

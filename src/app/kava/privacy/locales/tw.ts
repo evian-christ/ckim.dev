@@ -2,7 +2,7 @@ import type { PrivacyContent } from "./types";
 
 export const tw: PrivacyContent = {
   metaTitle: "Kava — 隱私權政策",
-  description: "瞭解 Kava 如何存取、使用、儲存與分享來自 Google Drive、OneDrive、Dropbox 及其他書庫的資訊，以及如何刪除資料或撤銷存取權。",
+  description: "瞭解 Kava 如何存取、使用、儲存與分享來自 OneDrive、Dropbox 及其他書庫的資訊，以及如何刪除資料或撤銷存取權。",
   heading: "隱私權政策",
   effectiveDateLabel: "生效日期：",
   intro: "Kava 是一款閱讀器，用於閱讀你擁有或獲准存取的書籍。本政策說明 Kava 如何存取、使用、儲存與分享來自檔案及已連接書庫的資訊，以及如何刪除資料或撤銷存取權。登入雲端服務不會建立 Kava 帳號。",
@@ -19,13 +19,10 @@ export const tw: PrivacyContent = {
       paragraphs: ["Kava 可以直接連接你設定的書庫，包括 Kavita、Komga、OPDS 與 SMB。登入憑證與書庫內容的請求會傳送至所選服務。在支援的情況下，閱讀進度與收藏也可能傳送至該服務。服務營運者可能會收到你的 IP 位址等連線資訊。保留在該服務中的資訊適用其營運者的政策。"],
     },
     {
-      title: "3. Google Drive",
+      title: "3. Google Drive（已停止支援）",
       paragraphs: [
-        "如果你的 Kava 版本提供 Google Drive，連接時會開啟 Google 的登入與授權流程。此流程會授予 Kava 存取你雲端硬碟內容的權限，但不會建立 Kava 帳號。Kava 使用帳戶識別碼與電子郵件地址，將連線與正確的 Google 帳戶建立關聯。",
-        "所要求的 drive.readonly 權限允許 Kava 查看與下載你整個 Google Drive 中的檔案。在 Kava 內，書庫僅限於你選擇的資料夾及其受支援的下層內容。Kava 會讀取檔案與資料夾的名稱、識別碼、上層關係、檔案類型、大小、版本與變更資訊，以建立並重新整理書庫。封面與書籍檔案會下載到你的裝置，供瀏覽與閱讀。Kava 不會使用此權限上傳、變更或刪除你的雲端硬碟原始檔案，也不會將閱讀位置寫回其中。",
-        "雲端硬碟的請求由 App 直接傳送給 Google。書庫資訊、下載的檔案與閱讀位置保存在裝置上，用於顯示書庫與離線閱讀。以書名查詢作品資訊時，可能會連線至「作品資訊與其他語言標題搜尋」所述的服務。開發者不會透過其營運的後端接收你的 Google 權杖或雲端硬碟中的書籍內容。",
-        "Google 的登入工具與服務可能會處理帳戶或個人資料資訊、使用者與裝置識別碼、IP 位址或概略位置以及使用資訊，以提供登入、安全與服務營運，包括服務分析。Google 本身的隱私權政策適用於其處理行為。App 不會要求你提供電話號碼來連接雲端硬碟。",
-        "Kava 對於從 Google API 取得之資訊的使用與轉移，將遵守《Google API 服務使用者資料政策》，包括其中的有限使用（Limited Use）規定。Google 使用者資料用於提供此處所述的書庫與閱讀功能，不會被出售、用於廣告或用於訓練通用 AI 模型。",
+        "目前版本的 Kava 不會連接 Google Drive、要求存取 Google 帳戶，也不會向 Google Drive 傳送請求。透過「檔案」App 中的位置匯入的書籍檔案會視為匯入的檔案處理。",
+        "較早版本可以透過唯讀的 drive.readonly 權限連接 Google Drive。如果你使用過該連線，可以透過下方連結，在 Google 帳戶的第三方連結中移除 Kava 的存取權。該連線的書庫資訊與已下載的副本可能會保留在你的裝置上，直到你將其移除或刪除 App。Kava 對於從 Google API 取得之資訊的使用與轉移，遵守《Google API 服務使用者資料政策》，包括其中的有限使用（Limited Use）規定；這些資訊不會被出售、用於廣告或用於訓練通用 AI 模型。",
       ],
     },
     {
@@ -46,7 +43,7 @@ export const tw: PrivacyContent = {
     {
       title: "6. 作品資訊與其他語言標題搜尋",
       paragraphs: [
-        "自動補充作品資訊預設為開啟，可以在 App 設定中關閉，包括在連接雲端書庫之前關閉。自動補充與手動連結 MangaUpdates 可能會將書名、搜尋字詞或 MangaUpdates 作品 ID 傳送至 MangaUpdates，以取得作品資訊與封面圖片。其中可能包括來自 Google Drive、OneDrive、Dropbox 或其他已連接書庫的標題。書籍內容、雲端驗證權杖、密碼與伺服器登入憑證不會傳送至 MangaUpdates。關閉自動查詢不會阻止你明確要求的手動作品資訊查詢。",
+        "自動補充作品資訊預設為開啟，可以在 App 設定中關閉，包括在連接雲端書庫之前關閉。自動補充與手動連結 MangaUpdates 可能會將書名、搜尋字詞或 MangaUpdates 作品 ID 傳送至 MangaUpdates，以取得作品資訊與封面圖片。其中可能包括來自 OneDrive、Dropbox 或其他已連接書庫的標題。書籍內容、雲端驗證權杖、密碼與伺服器登入憑證不會傳送至 MangaUpdates。關閉自動查詢不會阻止你明確要求的手動作品資訊查詢。",
         "如果你在連結書籍時選擇 Open Library，或重新整理現有的 Open Library 連結，Kava 會將你的搜尋字詞或 Open Library 作品 ID 傳送至 Open Library，以取得作品資訊與封面圖片。自動補充不使用 Open Library。",
         "如果你啟用其他語言標題搜尋，Kava 可能會將書名傳送至維基百科以尋找連結的英文標題，然後使用該標題搜尋 MangaUpdates。此功能預設為關閉，並可在設定中停用。MangaUpdates、Open Library、維基百科與圖片代管服務可能會收到你的 IP 位址等連線資訊。較早版本的 Kava 使用 AniList 而非 MangaUpdates 進行這些查詢。",
       ],
@@ -54,7 +51,7 @@ export const tw: PrivacyContent = {
     {
       title: "7. iCloud、購買與備份",
       paragraphs: [
-        "如果你使用 iCloud 書庫或啟用書庫同步，Apple 的 iCloud 服務會依據你選擇的功能，儲存所選書庫的檔案，或受支援的書庫資訊與閱讀狀態。僅連接 Google Drive、OneDrive 或 Dropbox 並不會啟用這些遠端書庫的跨裝置同步。Kava 不會在書庫同步中包含它們的驗證權杖。iCloud 的可用性與處理方式取決於你的 Apple 帳號與 Apple 的政策。",
+        "如果你使用 iCloud 書庫或啟用書庫同步，Apple 的 iCloud 服務會依據你選擇的功能，儲存所選書庫的檔案，或受支援的書庫資訊與閱讀狀態。僅連接 OneDrive 或 Dropbox 並不會啟用這些遠端書庫的跨裝置同步。Kava 不會在書庫同步中包含它們的驗證權杖。iCloud 的可用性與處理方式取決於你的 Apple 帳號與 Apple 的政策。",
         "Kava Pro 的購買與回復購買透過 Apple 的 App Store 處理。Kava 使用購買權益資訊來啟用 Pro 功能；開發者不會收到你的付款卡詳細資料。依據作業系統設定，其他本機 App 資料可能會包含在裝置備份中。為閱讀而下載的原始檔案儲存在標示為不納入裝置備份的 App 目錄中。",
       ],
     },
@@ -62,7 +59,7 @@ export const tw: PrivacyContent = {
       title: "8. 保留、刪除與撤銷存取權",
       paragraphs: [
         "書庫資訊與閱讀紀錄保留在你的裝置上，以支援 App 功能。下載的原始檔案在透過下載管理或適用的 App 儲存空間清理移除之前，可持續用於離線閱讀。匯入的書籍可以透過管理檔案刪除，封面快取可以在快取設定中清除。中斷書庫連線與刪除已下載的副本是各自獨立的操作。",
-        "請在 Kava 的連線設定中移除雲端書庫。移除某個帳號的最後一個連線會清除其本機登入資訊；當其他連線仍在使用該帳號時，可能仍需要相關憑證。中斷書庫連線不會自動刪除已下載的副本，也不會撤銷對整個服務的授權。如需撤銷授權，請從 Google 帳戶的第三方連結、Microsoft 帳戶的 App 權限或 Dropbox 的已連結應用程式中移除 Kava。直接連結請見下方。撤銷後，日後的授權存取會停止，但不會清除已下載到裝置上的副本。請透過 Kava 的下載管理另行刪除這些副本。刪除本機副本不會變更 Google Drive、OneDrive、Dropbox 或已連接伺服器中的原始檔案。",
+        "請在 Kava 的連線設定中移除雲端書庫。移除某個帳號的最後一個連線會清除其本機登入資訊；當其他連線仍在使用該帳號時，可能仍需要相關憑證。中斷書庫連線不會自動刪除已下載的副本，也不會撤銷對整個服務的授權。如需撤銷授權，請從 Google 帳戶的第三方連結（如果你曾在較早版本中使用 Google Drive）、Microsoft 帳戶的 App 權限或 Dropbox 的已連結應用程式中移除 Kava。直接連結請見下方。撤銷後，日後的授權存取會停止，但不會清除已下載到裝置上的副本。請透過 Kava 的下載管理另行刪除這些副本。刪除本機副本不會變更 OneDrive、Dropbox 或已連接伺服器中的原始檔案。",
         "刪除 App 會移除其本機檔案與偏好設定，但不一定會移除鑰匙圈項目、備份，或儲存在 iCloud 與已連接服務中的資料。請透過相關服務與作業系統設定管理這些副本。對於伺服器端的紀錄，請聯絡伺服器營運者。開發者無法代你存取或刪除你裝置上或私人服務中的檔案。",
       ],
     },

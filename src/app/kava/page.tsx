@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Kava — Your book libraries",
-  description: "Read comics and books from files and connected libraries. Learn about Kava’s Google Drive, OneDrive and Dropbox connections, support and privacy.",
+  description: "Read comics and books from files and connected libraries. Learn about Kava’s OneDrive and Dropbox connections, support and privacy.",
   alternates: { canonical: "https://ckim.dev/kava/" },
 };
 
@@ -20,9 +20,8 @@ export default function KavaPage() {
       </section>
       <section className="space-y-3">
         <h2 className="text-lg font-semibold">Your cloud libraries</h2>
-        <p className="leading-8">Where available, connect Google Drive, OneDrive or Dropbox, choose an existing library folder, and browse its supported books. Sign in with the service that stores your files; you do not need a Kava account or a separate book server.</p>
+        <p className="leading-8">Where available, connect OneDrive or Dropbox, choose an existing library folder, and browse its supported books. Sign in with the service that stores your files; you do not need a Kava account or a separate book server.</p>
         <ul className="list-disc space-y-2 pl-6 leading-8">
-          <li><strong>Google Drive:</strong> folders in My Drive. One Google account can be connected at a time.</li>
           <li><strong>OneDrive:</strong> folders in a personal Microsoft account. Currently available for testing on iPhone and iPad.</li>
           <li><strong>Dropbox:</strong> existing folders in your personal library. Dropbox Business team spaces are not included.</li>
         </ul>
@@ -37,7 +36,7 @@ export default function KavaPage() {
         <Link href="/kava/support/" className="underline">Support and contact</Link>
         <Link href="/kava/privacy/" className="underline">Privacy policy</Link>
       </nav>
-      <p className="text-sm leading-6">Kava is developed by Chan Kim and is not affiliated with Google, Microsoft or Dropbox. Contact <a href="mailto:kavareader@gmail.com" className="underline">kavareader@gmail.com</a>.</p>
+      <p className="text-sm leading-6">Kava is developed by Chan Kim and is not affiliated with Microsoft or Dropbox. Contact <a href="mailto:kavareader@gmail.com" className="underline">kavareader@gmail.com</a>.</p>
     </div>
   );
 }

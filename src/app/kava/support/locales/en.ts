@@ -2,18 +2,18 @@ import type { SupportContent } from "./types";
 
 export const en: SupportContent = {
   metaTitle: "Kava — Support",
-  description: "Help connecting Google Drive, OneDrive, Dropbox and other Kava libraries, reading books offline, managing covers and removing data.",
+  description: "Help connecting OneDrive, Dropbox and other Kava libraries, reading books offline, managing covers and removing data.",
   heading: "Support",
   intro: "Get help connecting your libraries and reading your own books with Kava. Feature availability depends on your app version and platform.",
   sections: [
     {
       title: "How do I connect a cloud library?",
-      paragraphs: ["Where available, open Kava’s connection settings, add a connection and choose Google Drive, OneDrive or Dropbox. Sign in on the provider’s authorization screen, approve file access, choose your existing library folder and connect. Kava lists supported books in that folder and its supported descendants. You do not need a Kava account or a separate book server. The requested permission can cover more of your cloud account than the folder displayed in Kava; see the privacy policy for the provider-specific scope. Kava uses read permissions and does not upload, edit or delete the originals."],
+      paragraphs: ["Where available, open Kava’s connection settings, add a connection and choose OneDrive or Dropbox. Sign in on the provider’s authorization screen, approve file access, choose your existing library folder and connect. Kava lists supported books in that folder and its supported descendants. You do not need a Kava account or a separate book server. The requested permission can cover more of your cloud account than the folder displayed in Kava; see the privacy policy for the provider-specific scope. Kava uses read permissions and does not upload, edit or delete the originals."],
     },
     {
       title: "Which accounts and folders are supported?",
       paragraphs: [
-        "Google Drive: folders in My Drive and one Google account at a time. Multiple folders from that account are subject to Kava’s connection limits. Workspace Shared Drives, Drive shortcuts and Google Docs are not part of the current book-library support.",
+        "Google Drive: Kava no longer connects to Google Drive directly. If Google Drive appears as a location in the Files app, you can still import supported book files from there.",
         "OneDrive: personal Microsoft accounts, currently for testing on iPhone and iPad. Work or school accounts and SharePoint libraries are not supported. OneDrive sign-in is not currently available in Kava for Mac.",
         "Dropbox: existing folders in your personal library. Dropbox Business team spaces and team administration are not included. Where supported, multiple accounts and folders follow Kava’s connection and Pro limits.",
       ],
@@ -21,7 +21,7 @@ export const en: SupportContent = {
     {
       title: "A connection is missing or sign-in did not finish",
       paragraphs: [
-        "Cloud connections are in testing and may not appear in your installed version or on every platform. Provider verification, development-mode access or account restrictions can also affect sign-in. This website does not announce public approval or release by Google, Microsoft or Dropbox.",
+        "Cloud connections are in testing and may not appear in your installed version or on every platform. Provider verification, development-mode access or account restrictions can also affect sign-in. This website does not announce public approval or release by Microsoft or Dropbox.",
         "If sign-in was cancelled, return to Kava and try again. If access expired or was revoked, sign in again with the same account. For OneDrive, choose a personal Microsoft account. If the provider displays an unverified-app warning or blocks sign-in, contact support with the displayed message. Never share a sign-in code, password or token.",
       ],
     },
@@ -39,13 +39,13 @@ export const en: SupportContent = {
     },
     {
       title: "Which files can I read?",
-      paragraphs: ["Kava’s readers support CBZ, ZIP, CBR, RAR, PDF, EPUB and TXT. Use the file library’s add/import action to select books or a folder, or open supported books from a connected library. Password-protected, DRM-protected, damaged or unusual archive variants may not open. Keep enough free storage for the original file and temporary reading data. Connecting a cloud folder does not turn Google Docs or other cloud-native documents into supported book files."],
+      paragraphs: ["Kava’s readers support CBZ, ZIP, CBR, RAR, PDF, EPUB and TXT. Use the file library’s add/import action to select books or a folder, or open supported books from a connected library. Password-protected, DRM-protected, damaged or unusual archive variants may not open. Keep enough free storage for the original file and temporary reading data. Connecting a cloud folder does not turn cloud-native documents into supported book files."],
     },
     {
       title: "How do I disconnect or delete data?",
       paragraphs: [
         "Remove a saved library in Kava’s connection settings. Remove downloaded copies through download management, imported files through file management and cover caches through cache settings. These are separate actions: removing a connection does not automatically delete downloaded copies or revoke the provider-wide authorization. Removing the last connection for an account clears its local sign-in information; another connection may still use that account.",
-        "Google: remove Kava from your Google Account’s third-party connections. Microsoft: remove Kava in your personal Microsoft account’s app permission management. Dropbox: disconnect Kava under connected apps in Dropbox account settings. Direct links are provided below. Revoking authorization stops future authorized access but does not erase existing downloads. Deleting local copies does not change the originals in Google Drive, OneDrive, Dropbox or a connected server.",
+        "Google: if you connected Google Drive in an earlier version, remove Kava from your Google Account’s third-party connections. Microsoft: remove Kava in your personal Microsoft account’s app permission management. Dropbox: disconnect Kava under connected apps in Dropbox account settings. Direct links are provided below. Revoking authorization stops future authorized access but does not erase existing downloads. Deleting local copies does not change the originals in OneDrive, Dropbox or a connected server.",
       ],
     },
     {

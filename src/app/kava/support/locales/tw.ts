@@ -2,18 +2,18 @@ import type { SupportContent } from "./types";
 
 export const tw: SupportContent = {
   metaTitle: "Kava — 支援",
-  description: "Kava 說明：連接 Google Drive、OneDrive、Dropbox 等書庫、離線閱讀、管理封面與刪除資料。",
+  description: "Kava 說明：連接 OneDrive、Dropbox 等書庫、離線閱讀、管理封面與刪除資料。",
   heading: "支援",
   intro: "取得在 Kava 中連接書庫並閱讀你自己的書籍的說明。功能是否可用取決於 App 版本與平台。",
   sections: [
     {
       title: "如何連接雲端書庫？",
-      paragraphs: ["在支援的環境中，開啟 Kava 的連線設定，新增連線並選擇 Google Drive、OneDrive 或 Dropbox。在服務的授權畫面登入並允許存取檔案，然後選擇現有的書庫資料夾並連接。Kava 會列出該資料夾及其受支援子資料夾中的受支援書籍。你不需要 Kava 帳號或另外的書籍伺服器。所要求的權限可能涵蓋比 Kava 中顯示的資料夾更大範圍的雲端帳號；各服務的權限範圍請參閱隱私權政策。Kava 只使用讀取權限，不會上傳、編輯或刪除原始檔案。"],
+      paragraphs: ["在支援的環境中，開啟 Kava 的連線設定，新增連線並選擇 OneDrive 或 Dropbox。在服務的授權畫面登入並允許存取檔案，然後選擇現有的書庫資料夾並連接。Kava 會列出該資料夾及其受支援子資料夾中的受支援書籍。你不需要 Kava 帳號或另外的書籍伺服器。所要求的權限可能涵蓋比 Kava 中顯示的資料夾更大範圍的雲端帳號；各服務的權限範圍請參閱隱私權政策。Kava 只使用讀取權限，不會上傳、編輯或刪除原始檔案。"],
     },
     {
       title: "支援哪些帳號與資料夾？",
       paragraphs: [
-        "Google Drive：支援「我的雲端硬碟」中的資料夾，一次只能連接一個 Google 帳號。同一帳號的多個資料夾受 Kava 連線數量限制。Workspace 共用雲端硬碟、雲端硬碟捷徑與 Google 文件不在目前的書庫支援範圍內。",
+        "Google Drive：Kava 不再直接連接 Google Drive。如果「檔案」App 中顯示 Google Drive 位置，你仍可從中匯入受支援的書籍檔案。",
         "OneDrive：支援個人 Microsoft 帳戶，目前在 iPhone 與 iPad 上測試中。不支援公司或學校帳戶以及 SharePoint 文件庫。Mac 版 Kava 目前無法使用 OneDrive 登入。",
         "Dropbox：支援個人空間中的現有資料夾。不包含 Dropbox Business 團隊空間與團隊管理功能。在支援的環境中，多個帳號與資料夾受 Kava 連線數量與 Pro 限制。",
       ],
@@ -21,7 +21,7 @@ export const tw: SupportContent = {
     {
       title: "找不到連線選項或登入未完成",
       paragraphs: [
-        "雲端連線仍在測試中，可能不會出現在你安裝的版本或所有平台上。服務方的 App 驗證狀態、開發模式存取限制或帳號限制也可能影響登入。本網站並不代表 Google、Microsoft 或 Dropbox 已公開核准或發布。",
+        "雲端連線仍在測試中，可能不會出現在你安裝的版本或所有平台上。服務方的 App 驗證狀態、開發模式存取限制或帳號限制也可能影響登入。本網站並不代表 Microsoft 或 Dropbox 已公開核准或發布。",
         "如果取消了登入，請返回 Kava 再試一次。如果存取權已過期或被撤銷，請使用同一帳號重新登入。OneDrive 請選擇個人 Microsoft 帳戶。如果服務顯示未驗證 App 的警告或封鎖登入，請附上顯示的訊息並透過支援信箱與我們聯絡。切勿分享登入代碼、密碼或權杖。",
       ],
     },
@@ -39,13 +39,13 @@ export const tw: SupportContent = {
     },
     {
       title: "可以閱讀哪些檔案？",
-      paragraphs: ["Kava 的閱讀器支援 CBZ、ZIP、CBR、RAR、PDF、EPUB 與 TXT。使用檔案書庫的新增／匯入功能選擇書籍或資料夾，或從已連接的書庫開啟受支援的書籍。受密碼或 DRM 保護、已損毀或格式特殊的壓縮檔可能無法開啟。請保留足夠的儲存空間存放原始檔案與暫時的閱讀資料。連接雲端資料夾不會把 Google 文件等雲端原生文件變成受支援的書籍檔案。"],
+      paragraphs: ["Kava 的閱讀器支援 CBZ、ZIP、CBR、RAR、PDF、EPUB 與 TXT。使用檔案書庫的新增／匯入功能選擇書籍或資料夾，或從已連接的書庫開啟受支援的書籍。受密碼或 DRM 保護、已損毀或格式特殊的壓縮檔可能無法開啟。請保留足夠的儲存空間存放原始檔案與暫時的閱讀資料。連接雲端資料夾不會把雲端原生文件變成受支援的書籍檔案。"],
     },
     {
       title: "如何中斷連線或刪除資料？",
       paragraphs: [
         "在 Kava 的連線設定中移除已儲存的書庫。下載的副本可在下載管理中刪除，匯入的檔案可在管理檔案中刪除，封面快取可在快取設定中清除。這些是各自獨立的操作：移除連線不會自動刪除已下載的副本，也不會撤銷對整個服務的授權。移除某個帳號的最後一個連線會清除該帳號在裝置上的登入資訊；如果不是最後一個連線，其他連線仍可繼續使用該帳號。",
-        "Google：在 Google 帳戶的第三方連結中移除 Kava。Microsoft：在個人 Microsoft 帳戶的 App 權限管理中移除 Kava。Dropbox：在 Dropbox 帳戶設定的已連結應用程式中中斷 Kava。直接連結請見下方。撤銷授權會停止日後的授權存取，但不會刪除既有的下載。刪除裝置上的副本不會變更 Google Drive、OneDrive、Dropbox 或已連接伺服器中的原始檔案。",
+        "Google：如果你曾在較早版本中連接 Google Drive，請在 Google 帳戶的第三方連結中移除 Kava。Microsoft：在個人 Microsoft 帳戶的 App 權限管理中移除 Kava。Dropbox：在 Dropbox 帳戶設定的已連結應用程式中中斷 Kava。直接連結請見下方。撤銷授權會停止日後的授權存取，但不會刪除既有的下載。刪除裝置上的副本不會變更 OneDrive、Dropbox 或已連接伺服器中的原始檔案。",
       ],
     },
     {
