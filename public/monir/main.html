@@ -2,98 +2,107 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Monir – Support & FAQ</title>
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #f9f9f9;
-      color: #333;
-      padding: 40px 20px;
-      max-width: 700px;
-      margin: auto;
-    }
-
-    h1 {
-      font-size: 32px;
-      margin-bottom: 10px;
-    }
-
-    p.description {
-      font-size: 16px;
-      color: #555;
-      margin-bottom: 30px;
-    }
-
-    .faq {
-      margin-bottom: 30px;
-    }
-
-    .faq h2 {
-      font-size: 20px;
-      margin-bottom: 10px;
-      color: #111;
-    }
-
-    .faq p {
-      margin: 0;
-      font-size: 16px;
-      color: #444;
-    }
-
-    .contact {
-      margin-top: 40px;
-      border-top: 1px solid #ccc;
-      padding-top: 20px;
-    }
-
-    .contact h2 {
-      font-size: 20px;
-    }
-
-    a {
-      color: #007aff;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monu Support</title>
+  <meta name="description" content="Answers about Monu, the spending app for iPhone, and how to reach us." />
+  <link rel="icon" href="bars.svg" type="image/svg+xml" />
+  <link rel="preload" href="nunito.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="monu.css" />
 </head>
 <body>
-  <h1>Monir Support</h1>
-  <p class="description">Find answers to frequently asked questions and contact support.</p>
+  <nav aria-label="Monu">
+    <b>Monu</b>
+    <a href="main" aria-current="page">Support</a>
+    <a href="privacy">Privacy</a>
+  </nav>
 
-  <div class="faq">
-    <h2>🧾 What is Monir?</h2>
-    <p>Monir is a lightweight and intuitive app to track daily expenses and manage your budget with minimal effort.</p>
-  </div>
+  <header>
+    <h1>Support</h1>
+    <img src="bars.svg" alt="" width="176" height="187" />
+  </header>
 
-  <div class="faq">
-    <h2>💾 Where is my data stored?</h2>
-    <p>Your data is stored securely on your device and optionally backed up via iCloud if enabled in settings.</p>
-  </div>
+  <main>
+    <section>
+      <h2>What is Monu?</h2>
+      <div>
+        <p>An iPhone app that keeps track of what you spend. Type an amount, or a line like “lunch 12”, and it is recorded. You can set a budget, but you don’t need one.</p>
+      </div>
+    </section>
 
-  <div class="faq">
-    <h2>💳 What is Monir Pro?</h2>
-    <p>Monir Pro offers premium features like recurring expenses, advanced insights, and data export/import.</p>
-  </div>
+    <section>
+      <h2>Can it record payments by itself?</h2>
+      <div>
+        <p>Yes, once you connect it through Apple’s Shortcuts app. Settings&nbsp;› Automatic Recording shows the steps for Apple Pay in shops and for card messages (SMS). From iOS 27 on, notifications of card and bank apps work too.</p>
+        <p>If Monu is not sure about a payment, it asks you to check it. Every bank words its messages differently, so you can paste one there first and see how Monu would read it.</p>
+      </div>
+    </section>
 
-  <div class="faq">
-    <h2>🔁 Can I restore purchases?</h2>
-    <p>Yes! You can restore previous purchases from the General Settings page under “Restore Purchases”.</p>
-  </div>
+    <section>
+      <h2>What do I get with Monu Pro?</h2>
+      <div>
+        <p>You pay once and keep it. There is no subscription.</p>
+        <div class="plans">
+          <div>
+            <h3>Free</h3>
+            <ul>
+              <li>Recording by hand</li>
+              <li>Automatic recording</li>
+              <li>Budgets and categories</li>
+              <li>iCloud</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Monu Pro</h3>
+            <ul>
+              <li>Your months side by side, and where this one is heading</li>
+              <li>Every day in a calendar, and your usual week</li>
+              <li>What went up or down</li>
+              <li>Recurring expenses</li>
+              <li>Export and import</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <div class="faq">
-    <h2>📱 Is Monir available on iPad?</h2>
-    <p>Monir is currently optimized for iPhone. iPad support is not officially provided.</p>
-  </div>
+    <section>
+      <h2>How do I restore my purchase?</h2>
+      <div>
+        <p>Open Settings, tap Monu Pro at the top and choose Restore Purchase.</p>
+      </div>
+    </section>
 
-  <div class="contact">
-    <h2>📩 Contact</h2>
-    <p>If you have other questions, feel free to reach out:</p>
-    <p>Email: <a href="mailto:chankim97@outlook.com">chankim97@outlook.com</a></p>
-  </div>
+    <section>
+      <h2>Where is my data?</h2>
+      <div>
+        <p>On your iPhone and, while iCloud is on, in your own iCloud, which keeps your iPhones in sync. iCloud is on from the start. You can turn it off under Settings&nbsp;› Data &amp; Sync&nbsp;› Use iCloud.</p>
+        <p>The <a href="privacy">privacy policy</a> has the details.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Which languages does it speak?</h2>
+      <div>
+        <p>English, Korean, Japanese, Simplified and Traditional Chinese, French, German and Spanish. Monu follows your iPhone, and you can choose another language under Settings&nbsp;› Language.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Is there an iPad version?</h2>
+      <div>
+        <p>No. Monu is made for iPhone.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Something else?</h2>
+      <div>
+        <p>Write to us:</p>
+        <p class="mail"><a href="mailto:monir.careteam@gmail.com">monir.careteam@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2025 Chan Kim</footer>
 </body>
 </html>
