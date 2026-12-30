@@ -1,10 +1,29 @@
 <!DOCTYPE html>
+<!-- Written by scripts/monu/build.mjs. Change the words in scripts/monu/text.mjs. -->
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>
+    if (!document.referrer.startsWith(location.origin + "/monir/")) for (const l of navigator.languages || [navigator.language]) {
+      const code = /^zh/i.test(l) ? (!/hans/i.test(l) && /hant|tw|hk|mo/i.test(l) ? "tw" : "cn") : { en: "en", ko: "kr", ja: "jp", fr: "fr", de: "de", es: "es" }[l.slice(0, 2).toLowerCase()];
+      if (!code) continue;
+      if (code !== "en") location.replace(code + "/privacy");
+      break;
+    }
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Monu Privacy Policy</title>
   <meta name="description" content="How Monu, the spending app for iPhone, handles your data." />
+  <link rel="canonical" href="https://ckim.dev/monir/privacy" />
+  <link rel="alternate" hreflang="en" href="https://ckim.dev/monir/privacy" />
+  <link rel="alternate" hreflang="ko" href="https://ckim.dev/monir/kr/privacy" />
+  <link rel="alternate" hreflang="ja" href="https://ckim.dev/monir/jp/privacy" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://ckim.dev/monir/cn/privacy" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://ckim.dev/monir/tw/privacy" />
+  <link rel="alternate" hreflang="fr" href="https://ckim.dev/monir/fr/privacy" />
+  <link rel="alternate" hreflang="de" href="https://ckim.dev/monir/de/privacy" />
+  <link rel="alternate" hreflang="es" href="https://ckim.dev/monir/es/privacy" />
+  <link rel="alternate" hreflang="x-default" href="https://ckim.dev/monir/privacy" />
   <link rel="icon" href="bars.svg" type="image/svg+xml" />
   <link rel="preload" href="nunito.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="monu.css" />
@@ -97,6 +116,18 @@
     </section>
   </main>
 
-  <footer>© 2025 Chan Kim</footer>
+  <footer>
+    <nav aria-label="Language">
+      <a href="privacy" lang="en" hreflang="en" aria-current="page">English</a>
+      <a href="kr/privacy" lang="ko" hreflang="ko">한국어</a>
+      <a href="jp/privacy" lang="ja" hreflang="ja">日本語</a>
+      <a href="cn/privacy" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      <a href="tw/privacy" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a>
+      <a href="fr/privacy" lang="fr" hreflang="fr">Français</a>
+      <a href="de/privacy" lang="de" hreflang="de">Deutsch</a>
+      <a href="es/privacy" lang="es" hreflang="es">Español</a>
+    </nav>
+    <p>© 2025 Chan Kim</p>
+  </footer>
 </body>
 </html>
