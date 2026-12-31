@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <script>
-    if (!document.referrer.startsWith(location.origin + "/monir/")) for (const l of navigator.languages || [navigator.language]) {
+    if (location.hash !== "#en" && !document.referrer.startsWith(location.origin + "/monir/")) for (const l of navigator.languages || [navigator.language]) {
       const code = /^zh/i.test(l) ? (!/hans/i.test(l) && /hant|tw|hk|mo/i.test(l) ? "tw" : "cn") : { en: "en", ko: "kr", ja: "jp", fr: "fr", de: "de", es: "es" }[l.slice(0, 2).toLowerCase()];
       if (!code) continue;
       if (code !== "en") location.replace(code + "/main");

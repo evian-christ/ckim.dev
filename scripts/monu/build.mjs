@@ -25,10 +25,10 @@ const block = (part, lang) => {
 
 const section = (title, body, lang) => `    <section>\n      <h2>${html(title, lang)}</h2>\n      <div>\n${body}\n      </div>\n    </section>\n`;
 
-// The app always opens the English address, so that page leads to the language of the phone.
-// Whoever comes from another of these pages has chosen English.
+// The App Store and Monu 2 link to the English address, so that page leads to the language of the phone.
+// Whoever comes from another of these pages has chosen English, and Monu adds #en when it is set to English.
 const detect = page => `  <script>
-    if (!document.referrer.startsWith(location.origin + "/monir/")) for (const l of navigator.languages || [navigator.language]) {
+    if (location.hash !== "#en" && !document.referrer.startsWith(location.origin + "/monir/")) for (const l of navigator.languages || [navigator.language]) {
       const code = /^zh/i.test(l) ? (!/hans/i.test(l) && /hant|tw|hk|mo/i.test(l) ? "tw" : "cn") : { en: "en", ko: "kr", ja: "jp", fr: "fr", de: "de", es: "es" }[l.slice(0, 2).toLowerCase()];
       if (!code) continue;
       if (code !== "en") location.replace(code + "/${page}");
