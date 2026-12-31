@@ -13,7 +13,7 @@ export const es: DocumentContent = {
   ] },
   sections: [
     { title: "En tu dispositivo", body: [
-      "Kava guarda *en tu dispositivo* los datos de conexión, las listas de tus bibliotecas, los ajustes, el historial de lectura, los favoritos, los marcadores, los resaltados, la información de los libros y las portadas, además de los libros que importas o descargas. Los usa para conectar tus bibliotecas, mostrar tus libros y abrirlos donde los dejaste. Los datos de inicio de sesión se guardan en el llavero del dispositivo.",
+      "Kava guarda *en tu dispositivo* los datos de conexión, las listas de tus bibliotecas, los ajustes, el historial de lectura, los favoritos, los marcadores, los resaltados, las notas, la información de los libros y las portadas, además de los libros que importas o descargas. Los usa para conectar tus bibliotecas, mostrar tus libros y abrirlos donde los dejaste. Los datos de inicio de sesión se guardan en el llavero del dispositivo.",
       "El desarrollador no tiene ningún servidor que guarde tus libros o tu historial de lectura. Kava no contiene SDK de publicidad ni de análisis, y no usa tus libros ni tu historial con fines publicitarios.",
     ] },
     { title: "Tus servidores y carpetas compartidas", body: ["Cuando conectas Kavita, Komga, OPDS o SMB, Kava envía tus datos de inicio de sesión y sus solicitudes directamente a ese servidor. Si el servidor lo permite, también se envían tu progreso de lectura y tus favoritos. Quien administra el servidor puede ver datos de conexión como tu dirección IP, y a lo que se guarda allí se le aplica su propia política."] },
@@ -37,7 +37,7 @@ export const es: DocumentContent = {
       "El contenido de tus libros, tus contraseñas y tus datos de inicio de sesión *no se envían a estos servicios*. Estos y los servidores de las imágenes de portada pueden ver datos de conexión como tu dirección IP. Las versiones anteriores de Kava usan AniList en lugar de MangaUpdates.",
     ] },
     { title: "iCloud y copias de seguridad", body: [
-      "Si usas una biblioteca de iCloud o activas la sincronización de biblioteca con iCloud, el servicio iCloud de Apple guarda, según la función, los archivos de esa biblioteca o la información de tu biblioteca y tu estado de lectura, incluidos marcadores y resaltados. Conectar Dropbox u OneDrive no activa esta función, y sus datos de inicio de sesión no se sincronizan. A iCloud se le aplican las políticas de Apple.",
+      "Si usas una biblioteca de iCloud o activas la sincronización de biblioteca con iCloud, el servicio iCloud de Apple guarda, según la función, los archivos de esa biblioteca o la información de tu biblioteca y tu estado de lectura, incluidos marcadores, resaltados y notas. Conectar Dropbox u OneDrive no activa esta función, y sus datos de inicio de sesión no se sincronizan. A iCloud se le aplican las políticas de Apple.",
       "Otros datos de la app pueden formar parte de la copia de seguridad de tu dispositivo, según sus ajustes. Los libros descargados para leer no se incluyen.",
     ] },
     { title: "Compras", body: ["Kava Pro se compra y se restaura a través del App Store de Apple. Kava comprueba si lo tienes para desbloquear las funciones Pro. El desarrollador no recibe tus datos de pago."] },

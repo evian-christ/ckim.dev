@@ -16,6 +16,8 @@ export interface DocumentContent {
   description: string;
   /** "|" is where the big heading breaks. */
   heading: string;
+  /** A sentence under the big heading. */
+  lead?: string;
   facts?: string[];
   short?: { title: string; items: string[] };
   sections: DocumentSection[];
@@ -34,7 +36,7 @@ const links: Record<string, string> = {
   dropboxPrivacy: "https://www.dropbox.com/privacy",
 };
 
-/** In the texts, *this* is strong and [this](name) is a link: to the privacy policy or to one of the addresses above. */
+/** In the texts, *this* is strong and [this](name) is a link: to the support page, the privacy policy or one of the addresses above. */
 function inline(text: string, code: LocaleCode): ReactNode {
   let line = text.replace(/ › /g, "\u00a0› ");
   // French puts a space before these signs that must not break.
@@ -44,7 +46,7 @@ function inline(text: string, code: LocaleCode): ReactNode {
     const link = /^\[(.+)\]\((\w+)\)$/.exec(part);
     if (!link) return <Fragment key={index}>{part}</Fragment>;
     const [, label, name] = link;
-    if (name === "privacy") return <Link key={index} href={localizedPath("privacy", code)}>{label}</Link>;
+    if (name === "support" || name === "privacy") return <Link key={index} href={localizedPath(name, code)}>{label}</Link>;
     if (!links[name]) throw new Error(`No address for the link ${name}`);
     return <a key={index} href={links[name]}>{label}</a>;
   });
@@ -85,7 +87,7 @@ function Mark() {
   );
 }
 
-/** The support page or the privacy policy in one language. */
+/** The introduction, the support page or the privacy policy in one language. */
 export function DocumentPage({ page, code, content }: { page: LocalizedPage; code: LocaleCode; content: DocumentContent }) {
   const { lang, languageLabel, nav } = locales[code];
   const heading = content.heading.split("|");
@@ -93,7 +95,7 @@ export function DocumentPage({ page, code, content }: { page: LocalizedPage; cod
   return (
     <div className="kava" lang={lang}>
       <nav aria-label="Kava">
-        <Link href="/kava/" className="brand">Kava</Link>
+        <Link href={localizedPath("home", code)} className="brand" aria-current={page === "home" ? "page" : undefined}>Kava</Link>
         {(["support", "privacy"] as const).map((other) => (
           <Link key={other} href={localizedPath(other, code)} aria-current={other === page ? "page" : undefined}>{nav[other]}</Link>
         ))}
@@ -102,6 +104,7 @@ export function DocumentPage({ page, code, content }: { page: LocalizedPage; cod
       <header className={isLong ? "long" : undefined}>
         <h1>{heading.map((line, index) => <Fragment key={line}>{index > 0 && <br />}{line}</Fragment>)}</h1>
         <Mark />
+        {content.lead && <p className="lead">{inline(content.lead, code)}</p>}
         {content.facts && <p>{content.facts.map((fact, index) => <Fragment key={fact}>{index > 0 && <br />}{inline(fact, code)}</Fragment>)}</p>}
       </header>
 

@@ -13,7 +13,7 @@ export const fr: DocumentContent = {
   ] },
   sections: [
     { title: "Sur votre appareil", body: [
-      "Kava conserve *sur votre appareil* les informations de connexion, les listes de vos bibliothèques, les réglages, l’historique de lecture, les favoris, les signets, les surlignages, les informations sur les livres et les couvertures, ainsi que les livres importés ou téléchargés. Elle s’en sert pour connecter vos bibliothèques, afficher vos livres et les rouvrir là où vous vous étiez arrêté. Les identifiants sont conservés dans le trousseau de l’appareil.",
+      "Kava conserve *sur votre appareil* les informations de connexion, les listes de vos bibliothèques, les réglages, l’historique de lecture, les favoris, les signets, les surlignages, les notes, les informations sur les livres et les couvertures, ainsi que les livres importés ou téléchargés. Elle s’en sert pour connecter vos bibliothèques, afficher vos livres et les rouvrir là où vous vous étiez arrêté. Les identifiants sont conservés dans le trousseau de l’appareil.",
       "Le développeur n’a aucun serveur qui enregistre vos livres ou votre historique de lecture. Kava ne contient aucun SDK publicitaire ou d’analyse et n’utilise ni vos livres ni votre historique à des fins publicitaires.",
     ] },
     { title: "Vos serveurs et partages", body: ["Quand vous connectez Kavita, Komga, OPDS ou SMB, Kava envoie vos identifiants et ses requêtes directement à ce serveur. Si le serveur le permet, votre progression et vos favoris sont envoyés aussi. La personne qui gère le serveur peut voir des informations de connexion comme votre adresse IP, et sa propre politique s’applique à ce qui y est conservé."] },
@@ -37,7 +37,7 @@ export const fr: DocumentContent = {
       "Le contenu de vos livres, vos mots de passe et vos identifiants *ne sont pas envoyés à ces services*. Ceux-ci et les hébergeurs des images de couverture peuvent voir des informations de connexion comme votre adresse IP. Les versions antérieures de Kava utilisent AniList au lieu de MangaUpdates.",
     ] },
     { title: "iCloud et sauvegardes", body: [
-      "Si vous utilisez une bibliothèque iCloud ou activez la synchronisation de la bibliothèque iCloud, le service iCloud d’Apple enregistre, selon la fonction, les fichiers de cette bibliothèque ou les informations de votre bibliothèque et votre état de lecture, signets et surlignages compris. Connecter Dropbox ou OneDrive n’active pas cette fonction, et leurs identifiants ne sont pas synchronisés. Les politiques d’Apple s’appliquent à iCloud.",
+      "Si vous utilisez une bibliothèque iCloud ou activez la synchronisation de la bibliothèque iCloud, le service iCloud d’Apple enregistre, selon la fonction, les fichiers de cette bibliothèque ou les informations de votre bibliothèque et votre état de lecture, signets, surlignages et notes compris. Connecter Dropbox ou OneDrive n’active pas cette fonction, et leurs identifiants ne sont pas synchronisés. Les politiques d’Apple s’appliquent à iCloud.",
       "Les autres données de l’app peuvent faire partie de la sauvegarde de votre appareil, selon ses réglages. Les livres téléchargés pour la lecture n’en font pas partie.",
     ] },
     { title: "Achats", body: ["L’achat et la restauration de Kava Pro passent par l’App Store d’Apple. Kava vérifie si vous l’avez, afin de débloquer les fonctions Pro. Le développeur ne reçoit pas vos informations de paiement."] },

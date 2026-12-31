@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 
-/** Two-letter country codes used as the last path segment, e.g. /kava/support/kr/. English has no segment. */
+/** Two-letter country codes used as the last path segment, e.g. /kava/kr/ and /kava/support/kr/. English has no segment. */
 export const localizedCodes = ["kr", "jp", "cn", "tw", "de", "es", "fr"] as const;
 export type LocalizedCode = (typeof localizedCodes)[number];
 export type LocaleCode = "en" | LocalizedCode;
-export type LocalizedPage = "support" | "privacy";
+export type LocalizedPage = "home" | "support" | "privacy";
 
 export const localeCodes: LocaleCode[] = ["en", ...localizedCodes];
 
@@ -14,7 +14,7 @@ interface LocaleInfo {
   /** Language name in its own language. */
   label: string;
   languageLabel: string;
-  nav: Record<LocalizedPage, string>;
+  nav: Record<"support" | "privacy", string>;
 }
 
 export const locales: Record<LocaleCode, LocaleInfo> = {
@@ -33,7 +33,7 @@ export function isLocalizedCode(value: string | undefined): value is LocalizedCo
 }
 
 export function localizedPath(page: LocalizedPage, code: LocaleCode): string {
-  return code === "en" ? `/kava/${page}/` : `/kava/${page}/${code}/`;
+  return `/kava/${page === "home" ? "" : `${page}/`}${code === "en" ? "" : `${code}/`}`;
 }
 
 const origin = "https://ckim.dev";

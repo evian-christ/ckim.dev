@@ -13,7 +13,7 @@ export const en: DocumentContent = {
   ] },
   sections: [
     { title: "On your device", body: [
-      "Kava keeps connection details, library lists, settings, reading history, favorites, bookmarks, highlights, book information and covers *on your device*, together with the books you import or download. It uses them to connect your libraries, show your books and open them where you left off. Sign-in details are kept in the device’s Keychain.",
+      "Kava keeps connection details, library lists, settings, reading history, favorites, bookmarks, highlights, notes, book information and covers *on your device*, together with the books you import or download. It uses them to connect your libraries, show your books and open them where you left off. Sign-in details are kept in the device’s Keychain.",
       "The developer has no server that stores your books or reading history. Kava contains no advertising or analytics SDKs and does not use your books or reading history for advertising.",
     ] },
     { title: "Your servers and file shares", body: ["When you connect Kavita, Komga, OPDS or SMB, Kava sends your sign-in details and its requests directly to that server. Where the server supports it, your reading progress and favorites are sent too. Whoever runs the server may see connection information such as your IP address, and their own policy applies to what is kept there."] },
@@ -37,7 +37,7 @@ export const en: DocumentContent = {
       "The contents of your books, your passwords and your sign-in details are *not sent to these services*. They and the hosts of the cover images may see connection information such as your IP address. Earlier versions of Kava use AniList instead of MangaUpdates.",
     ] },
     { title: "iCloud and backups", body: [
-      "If you use an iCloud library or turn on iCloud library sync, Apple’s iCloud stores the files of that library, or your library information and reading state including bookmarks and highlights, depending on which you use. Connecting Dropbox or OneDrive does not turn this on, and their sign-in details are not synced. Apple’s policies apply to iCloud.",
+      "If you use an iCloud library or turn on iCloud library sync, Apple’s iCloud stores the files of that library, or your library information and reading state including bookmarks, highlights and notes, depending on which you use. Connecting Dropbox or OneDrive does not turn this on, and their sign-in details are not synced. Apple’s policies apply to iCloud.",
       "Other data of the app can be part of your device’s own backup, depending on its settings. Books downloaded for reading are left out of it.",
     ] },
     { title: "Purchases", body: ["Kava Pro is bought and restored through Apple’s App Store. Kava checks whether you have it in order to unlock the Pro features. The developer does not receive your payment details."] },

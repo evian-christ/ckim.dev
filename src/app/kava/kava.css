@@ -1,4 +1,4 @@
-/* The look of the support page and the privacy policy: the graphite ground and typeface of the App Store pictures,
+/* The look of the Kava pages: the graphite ground and typeface of the App Store pictures,
    the K of the app icon and the orange of the reading progress bar. */
 @font-face { font-family: Nunito; src: url(./nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
 /* For Korean, Japanese and Chinese: the same without the quotation marks and dots, which belong to the other script there. */
@@ -31,6 +31,7 @@ body:has(.kava) { background: #202124; }
 .kava nav a { padding-block: 10px; }
 .kava nav a:not([aria-current], :hover) { text-decoration-color: transparent; }
 .kava nav .brand { margin-right: auto; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+.kava nav .brand:not(:hover) { text-decoration-color: transparent; }
 
 .kava header { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px 32px; padding: clamp(28px, 6vw, 72px) var(--side) clamp(28px, 6vw, 64px); }
 .kava .mark { display: block; height: auto; width: clamp(88px, 18vw, 196px); }
@@ -38,6 +39,7 @@ body:has(.kava) { background: #202124; }
 .kava:is(:lang(ko), :lang(ja), :lang(zh)) h1 { line-height: 1.12; letter-spacing: -.02em; }
 .kava header.long h1 { font-size: clamp(32px, 9.6vw, 84px); }
 .kava header p { grid-column: 1 / -1; color: var(--quiet); }
+.kava header .lead { max-width: 30em; color: var(--ink); font-size: clamp(20px, 2.4vw, 25px); font-weight: 700; line-height: 1.4; text-wrap: balance; }
 
 .kava main { padding: 24px var(--side) 40px; }
 .kava section { display: grid; grid-template-columns: 4fr 7fr; column-gap: 56px; padding-block: 30px; }

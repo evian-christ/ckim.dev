@@ -13,7 +13,7 @@ export const de: DocumentContent = {
   ] },
   sections: [
     { title: "Auf deinem Gerät", body: [
-      "Kava speichert Verbindungsdaten, Bibliothekslisten, Einstellungen, Leseverlauf, Favoriten, Lesezeichen, Markierungen, Buchinfos und Cover *auf deinem Gerät*, ebenso die Bücher, die du importierst oder herunterlädst. Damit verbindet Kava deine Bibliotheken, zeigt deine Bücher an und öffnet sie dort, wo du aufgehört hast. Anmeldedaten liegen im Schlüsselbund des Geräts.",
+      "Kava speichert Verbindungsdaten, Bibliothekslisten, Einstellungen, Leseverlauf, Favoriten, Lesezeichen, Markierungen, Notizen, Buchinfos und Cover *auf deinem Gerät*, ebenso die Bücher, die du importierst oder herunterlädst. Damit verbindet Kava deine Bibliotheken, zeigt deine Bücher an und öffnet sie dort, wo du aufgehört hast. Anmeldedaten liegen im Schlüsselbund des Geräts.",
       "Der Entwickler betreibt keinen Server, der deine Bücher oder deinen Leseverlauf speichert. Kava enthält keine Werbe- oder Analyse-SDKs und nutzt weder deine Bücher noch deinen Leseverlauf für Werbung.",
     ] },
     { title: "Deine Server und Freigaben", body: ["Wenn du Kavita, Komga, OPDS oder SMB verbindest, sendet Kava deine Anmeldedaten und seine Anfragen direkt an diesen Server. Unterstützt der Server es, werden auch Lesefortschritt und Favoriten gesendet. Wer den Server betreibt, kann Verbindungsdaten wie deine IP-Adresse sehen. Für alles, was dort gespeichert wird, gelten dessen eigene Richtlinien."] },
@@ -37,7 +37,7 @@ export const de: DocumentContent = {
       "Der Inhalt deiner Bücher, deine Passwörter und deine Anmeldedaten werden *nicht an diese Dienste gesendet*. Sie und die Anbieter der Coverbilder können Verbindungsdaten wie deine IP-Adresse sehen. Frühere Versionen von Kava nutzen AniList statt MangaUpdates.",
     ] },
     { title: "iCloud und Backups", body: [
-      "Wenn du eine iCloud-Bibliothek nutzt oder die iCloud-Bibliothekssynchronisierung einschaltest, speichert Apples iCloud je nach Funktion die Dateien dieser Bibliothek oder deine Bibliotheksinfos und deinen Lesestand samt Lesezeichen und Markierungen. Eine Verbindung mit Dropbox oder OneDrive schaltet das nicht ein, und deren Anmeldedaten werden nicht synchronisiert. Für iCloud gelten die Richtlinien von Apple.",
+      "Wenn du eine iCloud-Bibliothek nutzt oder die iCloud-Bibliothekssynchronisierung einschaltest, speichert Apples iCloud je nach Funktion die Dateien dieser Bibliothek oder deine Bibliotheksinfos und deinen Lesestand samt Lesezeichen, Markierungen und Notizen. Eine Verbindung mit Dropbox oder OneDrive schaltet das nicht ein, und deren Anmeldedaten werden nicht synchronisiert. Für iCloud gelten die Richtlinien von Apple.",
       "Andere Daten der App können je nach Einstellung im Backup deines Geräts enthalten sein. Zum Lesen heruntergeladene Bücher gehören nicht dazu.",
     ] },
     { title: "Käufe", body: ["Kava Pro wird über Apples App Store gekauft und wiederhergestellt. Kava prüft, ob du es hast, um die Pro-Funktionen freizuschalten. Der Entwickler erhält deine Zahlungsdaten nicht."] },
