@@ -1,0 +1,72 @@
+/* The look of the support page and the privacy policy: the graphite ground and typeface of the App Store pictures,
+   the K of the app icon and the orange of the reading progress bar. */
+@font-face { font-family: Nunito; src: url(./nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; }
+/* For Korean, Japanese and Chinese: the same without the quotation marks and dots, which belong to the other script there. */
+@font-face { font-family: "Nunito Latin"; src: url(./nunito.woff2) format("woff2"); font-weight: 200 1000; font-display: swap; unicode-range: U+20-7E, U+A0-B6, U+B8-24F, U+203A; }
+
+body:has(.kava) { background: #202124; }
+
+.kava {
+  --ink: #f5f6f8; --text: #c8cbd1; --quiet: #979ca5; --accent: #ff9500;
+  --side: max(24px, 50vw - 520px);
+  min-height: 100vh; background: #202124; color: var(--text); color-scheme: dark;
+  font: 500 17px/1.6 Nunito, ui-rounded, system-ui, sans-serif;
+  overflow-x: clip; -webkit-text-size-adjust: 100%; -webkit-font-smoothing: antialiased;
+}
+.kava:lang(ko) { font-family: "Nunito Latin", "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", system-ui, sans-serif; word-break: keep-all; }
+.kava:lang(ja) { font-family: "Nunito Latin", "Hiragino Sans", "Noto Sans JP", "Yu Gothic", system-ui, sans-serif; }
+.kava:lang(zh-Hans) { font-family: "Nunito Latin", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif; }
+.kava:lang(zh-Hant) { font-family: "Nunito Latin", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif; }
+
+.kava * { min-width: 0; }
+.kava :is(h1, h2, h3, strong) { color: var(--ink); }
+.kava strong { font-weight: 700; }
+
+.kava a { color: var(--ink); text-decoration: underline var(--accent) 3px; text-underline-offset: 5px; border-radius: 4px; }
+.kava a:hover { text-decoration-thickness: 5px; }
+.kava a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+
+.kava nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 clamp(18px, 6vw, 28px); font-weight: 700; }
+.kava > nav { padding: 20px var(--side); }
+.kava nav a { padding-block: 10px; }
+.kava nav a:not([aria-current], :hover) { text-decoration-color: transparent; }
+.kava nav .brand { margin-right: auto; font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+
+.kava header { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 24px 32px; padding: clamp(28px, 6vw, 72px) var(--side) clamp(28px, 6vw, 64px); }
+.kava .mark { display: block; height: auto; width: clamp(88px, 18vw, 196px); }
+.kava h1 { font-size: clamp(46px, 9vw, 96px); font-weight: 800; line-height: .98; letter-spacing: -.03em; }
+.kava:is(:lang(ko), :lang(ja), :lang(zh)) h1 { line-height: 1.12; letter-spacing: -.02em; }
+.kava header.long h1 { font-size: clamp(32px, 9.6vw, 84px); }
+.kava header p { grid-column: 1 / -1; color: var(--quiet); }
+
+.kava main { padding: 24px var(--side) 40px; }
+.kava section { display: grid; grid-template-columns: 4fr 7fr; column-gap: 56px; padding-block: 30px; }
+.kava h2 { font-size: 22px; font-weight: 800; line-height: 1.25; letter-spacing: -.01em; text-wrap: balance; }
+.kava section > div > * + * { margin-top: 16px; }
+.kava p { text-wrap: pretty; }
+
+.kava ul { list-style: none; padding: 0; }
+.kava li { position: relative; padding-left: 28px; }
+.kava li + li { margin-top: 6px; }
+/* A small progress bar, as under the covers in the app. */
+.kava li::before { content: ""; position: absolute; left: 0; top: .68em; width: 16px; height: 5px; border-radius: 5px; background: linear-gradient(90deg, var(--accent) 62%, #55585f 62%); }
+.kava .short { color: var(--ink); font-size: 20px; font-weight: 700; line-height: 1.4; text-wrap: balance; }
+.kava:is(:lang(ja), :lang(zh)) .short { text-wrap: wrap; }
+.kava:lang(ja) :is(h1, h2, h3) { font-weight: 700; }
+.kava .short li + li { margin-top: 10px; }
+.kava .short li::before { top: .56em; }
+
+.kava .columns { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+.kava h3 { margin-bottom: 10px; font-size: 17px; font-weight: 800; }
+.kava .mail { font-size: clamp(19px, 5.4vw, 30px); font-weight: 800; line-height: 1.3; letter-spacing: -.01em; overflow-wrap: anywhere; }
+
+.kava footer { padding: 24px var(--side) 48px; color: var(--quiet); font-size: 15px; }
+.kava footer p { margin-top: 20px; }
+.kava footer p a { color: inherit; text-decoration-color: transparent; }
+
+@media (max-width: 720px) {
+  .kava section { grid-template-columns: 1fr; row-gap: 10px; padding-block: 22px; }
+}
+@media (max-width: 480px) { .kava header.long { grid-template-columns: 1fr; } .kava header.long .mark { order: -1; } }
+@media (max-width: 420px) { .kava .columns { grid-template-columns: 1fr; gap: 24px; } }
+@media (max-width: 350px) { .kava header { grid-template-columns: 1fr; } .kava header .mark { order: -1; } }

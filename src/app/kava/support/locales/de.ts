@@ -1,72 +1,29 @@
-import type { SupportContent } from "./types";
+import type { DocumentContent } from "../../document";
 
-export const de: SupportContent = {
-  metaTitle: "Kava — Support",
-  description: "Hilfe zum Verbinden von OneDrive, Dropbox und anderen Kava-Bibliotheken, zum Offline-Lesen, zu Covern und zum Löschen von Daten.",
+export const de: DocumentContent = {
+  metaTitle: "Kava Support",
+  description: "Antworten zu Kava, dem Reader für Comics und Bücher auf iPhone, iPad und Mac, und wie du uns erreichst.",
   heading: "Support",
-  intro: "Hilfe zum Verbinden deiner Bibliotheken und zum Lesen deiner eigenen Bücher mit Kava. Welche Funktionen verfügbar sind, hängt von App-Version und Plattform ab.",
   sections: [
-    {
-      title: "Wie verbinde ich eine Cloud-Bibliothek?",
-      paragraphs: ["Öffne, sofern verfügbar, die Verbindungseinstellungen von Kava, füge eine Verbindung hinzu und wähle OneDrive oder Dropbox. Melde dich auf der Autorisierungsseite des Anbieters an, erlaube den Dateizugriff, wähle deinen vorhandenen Bibliotheksordner und verbinde ihn. Kava listet unterstützte Bücher in diesem Ordner und seinen unterstützten Unterordnern auf. Du brauchst kein Kava-Konto und keinen eigenen Buchserver. Die angeforderte Berechtigung kann mehr von deinem Cloud-Konto umfassen als den in Kava angezeigten Ordner; den genauen Umfang je Anbieter findest du in der Datenschutzerklärung. Kava nutzt Leseberechtigungen und lädt Originale weder hoch noch bearbeitet oder löscht es sie."],
-    },
-    {
-      title: "Welche Konten und Ordner werden unterstützt?",
-      paragraphs: [
-        "Google Drive: Kava verbindet sich nicht mehr direkt mit Google Drive. Wird Google Drive in der App „Dateien“ als Speicherort angezeigt, kannst du unterstützte Buchdateien weiterhin von dort importieren.",
-        "OneDrive: persönliche Microsoft-Konten, derzeit im Test auf iPhone und iPad. Geschäfts-, Schul- und Unikonten sowie SharePoint-Bibliotheken werden nicht unterstützt. Die OneDrive-Anmeldung ist in Kava für Mac derzeit nicht verfügbar.",
-        "Dropbox: vorhandene Ordner in deinem persönlichen Bereich. Teambereiche und Teamverwaltung von Dropbox Business sind nicht enthalten. Wo unterstützt, gelten für mehrere Konten und Ordner die Verbindungs- und Pro-Limits von Kava.",
-      ],
-    },
-    {
-      title: "Eine Verbindung fehlt oder die Anmeldung wurde nicht abgeschlossen",
-      paragraphs: [
-        "Cloud-Verbindungen befinden sich im Test und erscheinen möglicherweise nicht in deiner installierten Version oder auf jeder Plattform. Auch die App-Prüfung beim Anbieter, Zugriffsbeschränkungen im Entwicklungsmodus oder Kontoeinschränkungen können die Anmeldung beeinflussen. Diese Website kündigt keine öffentliche Freigabe oder Veröffentlichung durch Microsoft oder Dropbox an.",
-        "Wenn du die Anmeldung abgebrochen hast, kehre zu Kava zurück und versuche es erneut. Ist der Zugriff abgelaufen oder wurde er widerrufen, melde dich mit demselben Konto erneut an. Wähle für OneDrive ein persönliches Microsoft-Konto. Zeigt der Anbieter eine Warnung zu einer nicht verifizierten App an oder blockiert die Anmeldung, wende dich mit der angezeigten Meldung an den Support. Gib niemals Anmeldecodes, Passwörter oder Tokens weiter.",
-      ],
-    },
-    {
-      title: "Kann ich offline lesen?",
-      paragraphs: ["Ein Buch aus der Ferne muss vollständig heruntergeladen sein, bevor du es offline lesen kannst. Öffne es einmal, bestätige den Download, wenn du gefragt wirst, und warte, bis sich die Leseansicht öffnet. Fertige Kopien kannst du danach offline lesen, auch nach einem Neustart der App, solange die Verbindung aktiviert bleibt. Das bloße Anzeigen einer Bibliotheksliste lädt nicht alle Bücher herunter. Wenn du einen Download löschst, wird die lokale Kopie entfernt; zum erneuten Öffnen ist ein neuer Download nötig. Downloads über das Menü und mehrere Verbindungen können Kava Pro erfordern; Downloads zum Lesen folgen den Leseregeln der App."],
-    },
-    {
-      title: "Das Buch wird angezeigt, aber das Cover fehlt",
-      paragraphs: ["Cover können aus einem separaten Bild, der Vorschau des Cloud-Anbieters oder aus einem unterstützten Buch stammen. Kann kein verwendbares Cover gelesen werden, zeigt Kava möglicherweise ein Standardcover an, auch wenn das Original vorhanden ist. Prüfe, ob sich das Buch öffnen lässt, ob das Format unterstützt wird und ob es passwortgeschützt oder beschädigt ist. Aktualisiere die Bibliothek, wenn sich die Datei geändert hat. Nenne bei einer Meldung den Dienst, das Dateiformat und den angezeigten Fehler; das Buch selbst musst du nicht senden."],
-    },
-    {
-      title: "Probleme mit einem Server oder einer Dateifreigabe?",
-      paragraphs: ["Prüfe den gewählten Dienst, die Adresse, die Zugangsdaten und die Bibliotheksberechtigungen. Prüfe bei Kavita, Komga oder OPDS, ob sich die Adresse im Browser öffnen lässt. Prüfe bei SMB die Freigabeadresse und die Kontoberechtigungen. Befindet sich der Dienst in einem privaten Netzwerk, verbinde dich mit diesem Netzwerk oder dem nötigen VPN. Sende niemals deinen API Key, dein Passwort oder dein Anmeldetoken in einer Supportanfrage."],
-    },
-    {
-      title: "Welche Dateien kann ich lesen?",
-      paragraphs: ["Die Leseansichten von Kava unterstützen CBZ, ZIP, CBR, RAR, PDF, EPUB und TXT. Wähle über die Hinzufügen-/Importfunktion der Dateibibliothek Bücher oder einen Ordner aus, oder öffne unterstützte Bücher aus einer verbundenen Bibliothek. Passwort- oder DRM-geschützte, beschädigte oder ungewöhnliche Archivvarianten lassen sich möglicherweise nicht öffnen. Halte genug freien Speicher für die Originaldatei und temporäre Lesedaten bereit. Das Verbinden eines Cloud-Ordners macht cloudeigene Dokumente nicht zu unterstützten Buchdateien."],
-    },
-    {
-      title: "Wie trenne ich eine Verbindung oder lösche Daten?",
-      paragraphs: [
-        "Entferne eine gespeicherte Bibliothek in den Verbindungseinstellungen von Kava. Heruntergeladene Kopien entfernst du in der Downloadverwaltung, importierte Dateien über „Dateien verwalten“ und Cover-Caches in den Cache-Einstellungen. Das sind getrennte Schritte: Das Entfernen einer Verbindung löscht heruntergeladene Kopien nicht automatisch und widerruft nicht die Autorisierung beim Anbieter. Entfernst du die letzte Verbindung eines Kontos, werden dessen lokale Anmeldedaten gelöscht; ist es nicht die letzte, können andere Verbindungen das Konto weiter nutzen.",
-        "Google: Wenn du Google Drive in einer früheren Version verbunden hast, entferne Kava in den Drittanbieterverbindungen deines Google-Kontos. Microsoft: Entferne Kava in der App-Berechtigungsverwaltung deines persönlichen Microsoft-Kontos. Dropbox: Trenne Kava unter „Verbundene Apps“ in den Dropbox-Kontoeinstellungen. Direkte Links findest du unten. Ein Widerruf beendet künftige autorisierte Zugriffe, löscht aber keine vorhandenen Downloads. Das Löschen lokaler Kopien ändert nichts an den Originalen in OneDrive, Dropbox oder auf einem verbundenen Server.",
-      ],
-    },
-    {
-      title: "Kann ich die externe Suche nach Buchinformationen ausschalten?",
-      paragraphs: ["Die automatische Ergänzung von Reiheninformationen ist standardmäßig aktiviert. Du kannst sie in den Einstellungen von Kava ausschalten, vor dem Verbinden einer Bibliothek oder jederzeit danach. Wenn sie aktiviert ist, können Buchtitel aus verbundenen Bibliotheken an MangaUpdates gesendet werden, um Informationen und Cover abzurufen. Die optionale Suche mit alternativen Titeln kann Titel zusätzlich an Wikipedia senden; diese Option ist standardmäßig aus. Beim manuellen Verknüpfen kannst du MangaUpdates oder Open Library durchsuchen, und eine von dir angeforderte Suche wird auch bei ausgeschalteter Automatik ausgeführt. Frühere Versionen von Kava verwenden AniList statt MangaUpdates. Details findest du in der Datenschutzerklärung."],
-    },
-    {
-      title: "Was sollte eine Supportanfrage enthalten?",
-      paragraphs: ["Gib die Kava-Version, das Gerätemodell, die Betriebssystemversion, den betroffenen Dienst, die Schritte zum Nachstellen des Problems und den angezeigten Fehler an. Bei Dateiproblemen helfen Dateiformat und ungefähre Größe, bei Serverproblemen die Version der Serversoftware. Verdecke in Screenshots oder Protokollen E-Mail-Adressen, Passwörter, Anmeldecodes, API Keys, Tokens, Datei-IDs, private Pfade, Serveradressen und temporäre Download-URLs. Du musst weder Bücher senden noch Zugriff auf dein Cloud-Konto geben."],
-    },
-    {
-      title: "Datenschutzanfragen",
-      paragraphs: ["Nutze die Support-E-Mail unten für Fragen zum Datenschutz oder für Anfragen auf Auskunft, Berichtigung oder Löschung von Support-Korrespondenz. Daten bei einem verbundenen Server oder Cloud-Dienst verwaltest du in dessen Einstellungen oder über dessen Betreiber. Es gibt kein separates Kava-Konto, das gelöscht werden müsste. Das Löschen lokaler Daten, der Widerruf des Cloud-Zugriffs und das Löschen von Support-E-Mails sind getrennte Schritte."],
-    },
+    { title: "Was ist Kava?", body: ["Ein Reader für Comics und Bücher auf iPhone, iPad und Mac. Er öffnet die Bücher, die du schon hast, ob auf deinem Gerät, auf deinem eigenen Server oder in der Cloud. Ein Kava-Konto brauchst du nicht."] },
+    { title: "Welche Dateien kann ich lesen?", body: ["CBZ, CBR, CB7, ZIP, RAR, 7Z, PDF, EPUB und TXT.", "Beschädigte Dateien und solche mit Passwort oder DRM lassen sich eventuell nicht öffnen."] },
+    { title: "Was kann ich verbinden?", body: [
+      { "Server und Freigaben": ["Kavita", "Komga", "OPDS", "SMB"], "Cloud-Speicher": ["Dropbox", "OneDrive, auf iPhone und iPad"] },
+      "Öffne Einstellungen › Verbindungen › Verbindung hinzufügen. Bei Dropbox und OneDrive meldest du dich an und wählst den Ordner mit deinen Büchern. Kava liest ihn nur und ändert nie etwas an deinen Dateien.",
+      "OneDrive funktioniert mit privaten Microsoft-Konten, nicht mit Geschäfts- oder Schulkonten. Teambereiche in Dropbox werden nicht unterstützt.",
+    ] },
+    { title: "Was ist mit Google Drive?", body: ["Kava verbindet sich nicht mehr mit Google Drive. Wenn es in der App „Dateien“ erscheint, kannst du Bücher weiterhin von dort importieren."] },
+    { title: "Warum erreiche ich meinen Server nicht?", body: ["Öffne die Adresse in einem Browser auf demselben Gerät. Lädt sie dort auch nicht, prüfe die Adresse und das Netzwerk. Für einen Server zu Hause brauchst du dasselbe WLAN oder dein VPN.", "Lädt sie dort, prüfe in Kava deinen Benutzernamen, dein Passwort oder den API-Schlüssel. Bei SMB prüfe den Namen der Freigabe und ob dein Konto sie öffnen darf."] },
+    { title: "Warum klappt die Anmeldung bei Dropbox oder OneDrive nicht?", body: ["Öffne die Verbindung unter Einstellungen › Verbindungen, tippe auf „Erneut anmelden“ und nimm dasselbe Konto wie zuvor.", "Erscheint eine Warnung oder wird die Anmeldung blockiert, schreib uns, was dort steht. Welche Verbindungen du siehst, hängt auch von deinem Gerät und deiner Kava-Version ab."] },
+    { title: "Kann ich offline lesen?", body: ["Ja, sobald ein Buch auf deinem Gerät ist. Bücher aus Dropbox, OneDrive und SMB werden beim Öffnen geladen und bleiben dort.", "Du kannst auch im Menü eines Buchs „Herunterladen“ wählen. Dafür brauchst du Kava Pro. Lass die Verbindung eingeschaltet, sonst werden ihre Bücher ausgeblendet."] },
+    { title: "Warum fehlt ein Cover?", body: ["Findet Kava kein Bild zu einem Buch, erscheint ein einfaches Cover. Das Buch selbst kann trotzdem in Ordnung sein, also öffne es ruhig.", "Hat sich die Datei geändert, öffne die Verbindung unter Einstellungen › Verbindungen und tippe auf „Verbindung aktualisieren“."] },
+    { title: "Kann ich die Suche nach Buchinfos ausschalten?", body: ["Ja, unter Einstellungen › Erweiterte Einstellungen › Externe Metadatensuche. Sie ist von Anfang an eingeschaltet und sendet Buchtitel an MangaUpdates, um Genres, Beschreibungen und Cover zu finden. Mehr dazu steht in der [Datenschutzerklärung](privacy)."] },
+    { title: "Wie lösche ich etwas?", body: [
+      ["*Eine Verbindung:* Öffne sie unter Einstellungen › Verbindungen und tippe auf „Trennen“.", "*Einen Download:* Wähle im Menü des Buchs „Download löschen“.", "*Ein importiertes Buch:* Wähle im Menü des Buchs „Dateien verwalten“.", "*Cover:* Tippe unter Einstellungen › Cache-Einstellungen auf „Covercache leeren“."],
+      "Jeder dieser Schritte gilt für sich. Trennst du eine Verbindung, bleiben deine Downloads also erhalten. Die Bücher auf deinem Server, in Dropbox und in OneDrive bleiben, wo sie sind.",
+      "Willst du Kava auch den Zugriff entziehen, entferne die App in deinem Konto bei [Dropbox](dropboxAccess) oder [Microsoft](microsoftAccess) und, falls du früher Google Drive verbunden hattest, bei [Google](googleAccess).",
+    ] },
+    { title: "Wie stelle ich Kava Pro wieder her oder kündige es?", body: ["Zum Wiederherstellen öffne die Einstellungen, tippe oben auf Kava Pro und wähle „Käufe wiederherstellen“. Das Monatsabo kannst du in deinem App-Store-Konto kündigen."] },
+    { title: "Noch etwas?", body: ["Schreib uns, auch bei Fragen zu deinen Daten. Hilfreich sind dein Gerät, deine Kava-Version und was passiert ist. Bitte schick keine Passwörter, API-Schlüssel oder Anmeldecodes mit.", "@"] },
   ],
-  contactLabel: "Kontakt zum Entwickler Chan Kim",
-  contactNote: "Der E-Mail-Link öffnet deine Mail-App. Du kannst die Adresse auch kopieren und direkt schreiben.",
-  permissionsLabel: "Cloud-Berechtigungen verwalten",
-  permissionLinks: {
-    google: "Verbindungen des Google-Kontos verwalten",
-    microsoft: "App-Berechtigungen des Microsoft-Kontos verwalten",
-    dropbox: "Verbundene Dropbox-Apps verwalten",
-  },
 };

@@ -24,7 +24,7 @@ export const locales: Record<LocaleCode, LocaleInfo> = {
   cn: { lang: "zh-Hans", label: "简体中文", languageLabel: "语言", nav: { privacy: "隐私", support: "支持" } },
   tw: { lang: "zh-Hant", label: "繁體中文", languageLabel: "語言", nav: { privacy: "隱私權", support: "支援" } },
   de: { lang: "de", label: "Deutsch", languageLabel: "Sprache", nav: { privacy: "Datenschutz", support: "Support" } },
-  es: { lang: "es", label: "Español", languageLabel: "Idioma", nav: { privacy: "Privacidad", support: "Soporte" } },
+  es: { lang: "es", label: "Español", languageLabel: "Idioma", nav: { privacy: "Privacidad", support: "Ayuda" } },
   fr: { lang: "fr", label: "Français", languageLabel: "Langue", nav: { privacy: "Confidentialité", support: "Assistance" } },
 };
 
@@ -46,6 +46,7 @@ export function localizedMetadata(page: LocalizedPage, code: LocaleCode, content
   return {
     title: content.metaTitle,
     description: content.description,
+    icons: "/kava/icon.svg",
     alternates: { canonical: origin + localizedPath(page, code), languages },
   };
 }

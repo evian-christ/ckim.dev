@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { isLocalizedCode, locales, localizedPath, type LocaleCode } from "./locales";
+import { isLocalizedCode, locales, localizedPath, type LocaleCode } from "../locales";
 
 /** Keeps the reader in the language of the page they are on. */
 export function HeaderNav() {

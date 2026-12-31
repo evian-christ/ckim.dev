@@ -7,6 +7,6 @@ import { fr } from "./fr";
 import { jp } from "./jp";
 import { kr } from "./kr";
 import { tw } from "./tw";
-import type { PrivacyContent } from "./types";
+import type { DocumentContent } from "../../document";
 
-export const privacyContent: Record<LocaleCode, PrivacyContent> = { en, kr, jp, cn, tw, de, es, fr };
+export const privacyContent: Record<LocaleCode, DocumentContent> = { en, kr, jp, cn, tw, de, es, fr };

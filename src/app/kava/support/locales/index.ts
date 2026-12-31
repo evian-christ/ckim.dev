@@ -7,6 +7,6 @@ import { fr } from "./fr";
 import { jp } from "./jp";
 import { kr } from "./kr";
 import { tw } from "./tw";
-import type { SupportContent } from "./types";
+import type { DocumentContent } from "../../document";
 
-export const supportContent: Record<LocaleCode, SupportContent> = { en, kr, jp, cn, tw, de, es, fr };
+export const supportContent: Record<LocaleCode, DocumentContent> = { en, kr, jp, cn, tw, de, es, fr };

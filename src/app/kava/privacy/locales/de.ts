@@ -1,85 +1,66 @@
-import type { PrivacyContent } from "./types";
+import type { DocumentContent } from "../../document";
 
-export const de: PrivacyContent = {
-  metaTitle: "Kava — Datenschutzerklärung",
-  description: "Wie Kava auf Informationen aus OneDrive, Dropbox und anderen Buchbibliotheken zugreift, sie nutzt, speichert und weitergibt und wie du Daten löschst oder den Zugriff widerrufst.",
-  heading: "Datenschutzerklärung",
-  effectiveDateLabel: "Gültig ab:",
-  intro: "Kava ist ein Reader für Bücher, die dir gehören oder auf die du zugreifen darfst. Diese Erklärung beschreibt, wie Kava auf Informationen aus Dateien und verbundenen Bibliotheken zugreift, sie nutzt, speichert und weitergibt und wie du Daten löschst oder den Zugriff widerrufst. Durch die Anmeldung bei einem Cloud-Dienst wird kein Kava-Konto erstellt.",
+export const de: DocumentContent = {
+  metaTitle: "Kava Datenschutzerklärung",
+  description: "Was Kava speichert, was es an die verbundenen Dienste sendet und wie du deine Daten löschst oder den Zugriff widerrufst.",
+  heading: "Datenschutz-|erklärung",
+  facts: ["Gültig ab: 31. Dezember 2026", "App: Kava", "Entwickler: Chan Kim"],
+  short: { title: "Kurz gesagt", items: [
+    "Keine Werbung und keine Nutzungsanalyse",
+    "Kein Kava-Konto und kein Kava-Server, der deine Bücher oder deinen Leseverlauf speichert",
+    "In Dropbox und OneDrive liest Kava nur und ändert nie deine Dateien",
+    "Buchtitel gehen an MangaUpdates, um Infos zu den Büchern zu finden. Das kannst du ausschalten",
+  ] },
   sections: [
-    {
-      title: "1. Auf deinem Gerät gespeicherte Informationen",
-      paragraphs: [
-        "Kava speichert Verbindungsdaten, Bibliothekskataloge, App-Einstellungen, Leseverlauf, Favoriten, Buchmetadaten und Caches auf deinem Gerät. Importierte Bücher und heruntergeladene Originale werden zum lokalen Lesen verwendet. Zu den unterstützten Formaten gehören CBZ, ZIP, CBR, RAR, PDF, EPUB und TXT. Cloud-Authentifizierungstokens werden im Schlüsselbund des Geräts gespeichert oder von den Anmeldetools des Anbieters verwaltet.",
-        "Diese Informationen dienen dazu, deine Bibliotheken zu verbinden, Bücher anzuzeigen, Metadaten abzurufen, Lesepositionen wiederherzustellen und Einstellungen beizubehalten. Kava betreibt keinen eigenen Entwicklerserver zum Speichern deiner Buchdateien oder deines Leseverlaufs. Kava verwendet deine Buchdateien und deinen Leseverlauf nicht für Werbung. Die von der App genutzten externen Dienste werden unten beschrieben.",
-      ],
-    },
-    {
-      title: "2. Verbundene Server und Dateifreigaben",
-      paragraphs: ["Kava kann sich direkt mit von dir eingerichteten Bibliotheken verbinden, darunter Kavita, Komga, OPDS und SMB. Zugangsdaten und Anfragen nach Bibliotheksinhalten werden an den gewählten Dienst gesendet. Wo unterstützt, können auch Lesefortschritt und Favoriten an diesen Dienst gesendet werden. Dessen Betreiber kann Verbindungsinformationen wie deine IP-Adresse erhalten. Für die dort gespeicherten Informationen gelten die Richtlinien des Betreibers."],
-    },
-    {
-      title: "3. Google Drive (nicht mehr unterstützt)",
-      paragraphs: [
-        "Aktuelle Versionen von Kava verbinden sich nicht mit Google Drive, fordern keinen Zugriff auf ein Google-Konto an und senden keine Anfragen an Google Drive. Buchdateien, die du über einen Speicherort in der App „Dateien“ importierst, werden wie importierte Dateien behandelt.",
-        "Frühere Versionen konnten sich mit der reinen Leseberechtigung drive.readonly mit Google Drive verbinden. Wenn du diese Verbindung genutzt hast, kannst du den Zugriff von Kava in den Drittanbieterverbindungen deines Google-Kontos entfernen; der Link steht unten. Bibliotheksinformationen und heruntergeladene Kopien dieser Verbindung können auf deinem Gerät verbleiben, bis du sie entfernst oder die App löschst. Die Nutzung und Übertragung von Informationen, die Kava über Google APIs erhalten hat, entspricht der Nutzerdatenrichtlinie für Google API-Dienste, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Diese Informationen werden nicht verkauft, nicht für Werbung genutzt und nicht zum Trainieren allgemeiner KI-Modelle verwendet.",
-      ],
-    },
-    {
-      title: "4. OneDrive",
-      paragraphs: [
-        "Sofern verfügbar, verbindet OneDrive ein persönliches Microsoft-Konto mit Kava; ein Kava-Konto wird nicht erstellt. Die aktuelle Integration steht zu Testzwecken auf iPhone und iPad zur Verfügung und umfasst weder Geschäfts-, Schul- oder Unikonten noch SharePoint-Bibliotheken oder die OneDrive-Anmeldung auf dem Mac. Kava fordert die delegierte Berechtigung Files.Read an, um die Dateien des angemeldeten Nutzers zu lesen. Diese Berechtigung kann mehr Dateien umfassen als den von dir gewählten Bibliotheksordner; die App zeigt unterstützte Bücher unter deinem gewählten Ordner an.",
-        "Kava verwendet Kontokennungen und verfügbare Anzeigeinformationen des Kontos, um die Verbindung dem richtigen Microsoft-Konto zuzuordnen. Kava liest Datei- und Ordnernamen, Kennungen, übergeordnete Beziehungen, Typen, Größen, Versionen und Änderungen, um die Bibliothek zu pflegen, und ruft Cover und Buchdateien direkt von Microsoft oder dessen Content-Delivery-Dienst auf dein Gerät ab. Kava lädt keine OneDrive-Originaldateien hoch, bearbeitet oder löscht sie nicht und schreibt keine Lesepositionen dorthin zurück.",
-        "Authentifizierungsinformationen werden über die Anmeldetools von Microsoft in einem App-spezifischen Schlüsselbundspeicher aufbewahrt. Die Anmeldedienste von Microsoft können gemäß der Datenschutzerklärung von Microsoft Konto-, Geräte-, Netzwerk- und Diagnoseinformationen für Authentifizierung, Sicherheit und Betrieb des Dienstes verarbeiten. Der Entwickler erhält weder deine Microsoft-Tokens noch deine OneDrive-Bücher über ein vom Entwickler betriebenes Backend.",
-      ],
-    },
-    {
-      title: "5. Dropbox",
-      paragraphs: [
-        "Sofern verfügbar, verbindet Dropbox deine vorhandene Cloud-Bibliothek mit Kava; ein Kava-Konto wird nicht erstellt. Kava verwendet den Zugriffstyp „Full Dropbox“, damit du einen Bibliotheksordner außerhalb eines reinen App-Ordners wählen kannst. Die angeforderten Berechtigungen sind account_info.read, files.metadata.read und files.content.read. Sie erlauben das Lesen von Kontoinformationen, Dateimetadaten und -inhalten; Kava fordert keine Schreibberechtigungen für Dateien an. Die Autorisierung kann über den in Kava gewählten Ordner hinaus weitere Teile deiner Dropbox umfassen. Teambereiche und Teamverwaltung von Dropbox Business sind in der aktuellen Integration nicht enthalten.",
-        "Die Dropbox-Anmeldung öffnet die Autorisierungsseite des Anbieters über die Authentifizierungssitzung des Systems. Kava verwendet die zurückgegebene Kontokennung, Anzeigeinformationen des Kontos und die Kennung des Home-Namespace, um Verbindungen voneinander zu trennen. Zugriffs- und Aktualisierungstokens werden im Schlüsselbund des Geräts gespeichert. Datei- und Ordnernamen, Kennungen, übergeordnete Beziehungen, Typen, Größen, Revisionen und Änderungsinformationen dienen dazu, deine gewählte Bibliothek aufzubauen und zu aktualisieren. Cover und Buchdateien werden direkt von Dropbox auf das Gerät abgerufen; sie laufen nicht über ein vom Entwickler betriebenes Backend. Kava lädt keine Dropbox-Originale hoch, bearbeitet oder löscht sie nicht und schreibt keine Lesepositionen dorthin zurück. Dropbox verarbeitet Autorisierungs- und Dateianfragen gemäß der eigenen Datenschutzerklärung.",
-      ],
-    },
-    {
-      title: "6. Buchmetadaten und Suche mit alternativen Titeln",
-      paragraphs: [
-        "Die automatische Ergänzung von Metadaten ist standardmäßig aktiviert und kann in den Einstellungen der App deaktiviert werden, auch bevor du eine Cloud-Bibliothek verbindest. Bei der automatischen Ergänzung und der manuellen MangaUpdates-Verknüpfung können Buchtitel, Suchbegriffe oder MangaUpdates-Serien-IDs an MangaUpdates gesendet werden, um Buchinformationen und Coverbilder abzurufen. Dazu können Titel aus OneDrive, Dropbox oder einer anderen verbundenen Bibliothek gehören. Buchinhalte, Cloud-Authentifizierungstokens, Passwörter und Serverzugangsdaten werden nicht an MangaUpdates gesendet. Wenn du die automatische Suche deaktivierst, bleibt eine von dir ausdrücklich angeforderte manuelle Metadatensuche weiterhin möglich.",
-        "Wenn du beim Verknüpfen eines Buches Open Library auswählst oder eine vorhandene Open-Library-Verknüpfung aktualisierst, sendet Kava deine Suchbegriffe oder die Werk-ID von Open Library an Open Library, um Buchinformationen und Coverbilder abzurufen. Für die automatische Ergänzung wird Open Library nicht verwendet.",
-        "Wenn du die Suche mit alternativen Titeln aktivierst, kann Kava einen Buchtitel an Wikipedia senden, um einen verknüpften englischen Titel zu finden, und anschließend mit diesem Titel bei MangaUpdates suchen. Diese Funktion ist standardmäßig deaktiviert und kann in den Einstellungen ausgeschaltet werden. MangaUpdates, Open Library, Wikipedia und Bildhosting-Dienste können Verbindungsinformationen wie deine IP-Adresse erhalten. Frühere Versionen von Kava verwenden für diese Suchen AniList statt MangaUpdates.",
-      ],
-    },
-    {
-      title: "7. iCloud, Käufe und Backups",
-      paragraphs: [
-        "Wenn du iCloud-Bibliotheken verwendest oder die Bibliothekssynchronisierung aktivierst, speichern die iCloud-Dienste von Apple je nach gewählter Funktion die Dateien der ausgewählten Bibliothek oder unterstützte Bibliotheksinformationen und den Lesestatus. Das Verbinden von OneDrive oder Dropbox aktiviert für sich genommen keine geräteübergreifende Synchronisierung dieser entfernten Bibliotheken. Kava nimmt deren Authentifizierungstokens nicht in die Bibliothekssynchronisierung auf. Verfügbarkeit und Verarbeitung in iCloud hängen von deinem Apple-Konto und den Richtlinien von Apple ab.",
-        "Käufe von Kava Pro und deren Wiederherstellung werden über den App Store von Apple abgewickelt. Kava verwendet Informationen über die Kaufberechtigung, um Pro-Funktionen zu aktivieren; der Entwickler erhält keine Daten deiner Zahlungskarte. Andere lokale App-Daten können je nach Einstellungen des Betriebssystems in Geräte-Backups enthalten sein. Zum Lesen heruntergeladene Originale werden in einem App-Verzeichnis gespeichert, das als vom Geräte-Backup ausgeschlossen markiert ist.",
-      ],
-    },
-    {
-      title: "8. Aufbewahrung, Löschung und Widerruf des Zugriffs",
-      paragraphs: [
-        "Bibliotheksinformationen und Leseverlauf bleiben auf deinem Gerät gespeichert, um die Funktionen der App bereitzustellen. Heruntergeladene Originale bleiben zum Offline-Lesen verfügbar, bis sie über die Downloadverwaltung oder eine entsprechende Bereinigung des App-Speichers entfernt werden. Importierte Bücher kannst du über „Dateien verwalten“ löschen und Cover-Caches in den Cache-Einstellungen leeren. Das Trennen einer Bibliothek und das Löschen heruntergeladener Kopien sind getrennte Schritte.",
-        "Entferne eine Cloud-Bibliothek in den Verbindungseinstellungen von Kava. Wenn du die letzte Verbindung eines Kontos entfernst, werden dessen lokale Anmeldeinformationen gelöscht; solange eine andere Verbindung dieses Konto nutzt, können die Zugangsdaten weiterhin benötigt werden. Das Trennen einer Bibliothek löscht heruntergeladene Kopien nicht automatisch und widerruft nicht die Autorisierung beim Anbieter. Um diese Autorisierung zu widerrufen, entferne Kava aus den Drittanbieterverbindungen deines Google-Kontos (falls du Google Drive in einer früheren Version genutzt hast), den App-Berechtigungen deines Microsoft-Kontos oder den verbundenen Apps von Dropbox. Direkte Links findest du unten. Der Widerruf beendet künftige autorisierte Zugriffe, löscht aber keine bereits auf das Gerät heruntergeladenen Kopien. Lösche diese separat über die Downloadverwaltung von Kava. Das Löschen einer lokalen Kopie ändert nichts am Original in OneDrive, Dropbox oder auf einem verbundenen Server.",
-        "Das Löschen der App entfernt ihre lokalen Dateien und Einstellungen, aber nicht unbedingt Schlüsselbundeinträge, Backups oder Daten, die in iCloud oder bei verbundenen Diensten gespeichert sind. Verwalte diese Kopien über den jeweiligen Dienst und die Einstellungen des Betriebssystems. Wende dich wegen serverseitiger Daten an deinen Serverbetreiber. Der Entwickler kann nicht in deinem Namen auf Dateien auf deinem Gerät oder in privaten Diensten zugreifen oder sie löschen.",
-      ],
-    },
-    {
-      title: "9. Support- und Datenschutzanfragen",
-      paragraphs: [
-        "Wenn du eine Support-E-Mail sendest, erhält der Entwickler deine E-Mail-Adresse, deine Nachricht und alle Anhänge, die du beifügst. Diese Informationen werden zur Beantwortung und Fehlerbehebung verwendet. Die E-Mail wird von dem von dir gewählten E-Mail-Anbieter und dem Gmail-Dienst des Empfängers verarbeitet. Sende keine Passwörter, Anmeldecodes, API Keys, Authentifizierungstokens, privaten Download-URLs oder Buchdateien. Durch das Senden einer Supportanfrage erhält der Entwickler nicht automatisch Zugriff auf deine Cloud-Bibliothek.",
-        "Schreibe an kavareader@gmail.com, wenn du Fragen zum Datenschutz hast oder Auskunft über deine Support-Korrespondenz, deren Berichtigung oder Löschung wünschst. Support-Informationen werden so lange aufbewahrt, wie es für den Support erforderlich ist, und auf Anfrage gelöscht, sofern keine gesetzliche Aufbewahrungspflicht besteht.",
-      ],
-    },
-    {
-      title: "10. Externe Dienste, Website und Änderungen",
-      paragraphs: ["Diese Erklärung gilt für Kava, bereitgestellt von Chan Kim. Verbundene Dienste, Google, Microsoft, Dropbox, Apple, MangaUpdates, Open Library, AniList, Wikipedia und E-Mail-Anbieter haben eigene Datenschutzerklärungen. Der Hosting-Anbieter dieser Informationswebsite kann übliche Anfrageinformationen wie deine IP-Adresse verarbeiten, um die Seiten bereitzustellen und zu schützen. Kava wird unabhängig entwickelt und ist nicht mit Google, Microsoft oder Dropbox verbunden. Cloud-Verbindungen befinden sich im Test; die Verfügbarkeit hängt von deiner App-Version und Plattform ab. Die Beschreibung einer Verbindung auf dieser Seite kündigt keine öffentliche Freigabe oder Veröffentlichung durch den jeweiligen Anbieter an. Wenn sich der Umgang mit Daten ändert, werden diese Seite und das Gültigkeitsdatum aktualisiert."],
-    },
+    { title: "Auf deinem Gerät", body: [
+      "Kava speichert Verbindungsdaten, Bibliothekslisten, Einstellungen, Leseverlauf, Favoriten, Lesezeichen, Markierungen, Buchinfos und Cover *auf deinem Gerät*, ebenso die Bücher, die du importierst oder herunterlädst. Damit verbindet Kava deine Bibliotheken, zeigt deine Bücher an und öffnet sie dort, wo du aufgehört hast. Anmeldedaten liegen im Schlüsselbund des Geräts.",
+      "Der Entwickler betreibt keinen Server, der deine Bücher oder deinen Leseverlauf speichert. Kava enthält keine Werbe- oder Analyse-SDKs und nutzt weder deine Bücher noch deinen Leseverlauf für Werbung.",
+    ] },
+    { title: "Deine Server und Freigaben", body: ["Wenn du Kavita, Komga, OPDS oder SMB verbindest, sendet Kava deine Anmeldedaten und seine Anfragen direkt an diesen Server. Unterstützt der Server es, werden auch Lesefortschritt und Favoriten gesendet. Wer den Server betreibt, kann Verbindungsdaten wie deine IP-Adresse sehen. Für alles, was dort gespeichert wird, gelten dessen eigene Richtlinien."] },
+    { title: "Dropbox", body: [
+      "Du meldest dich auf der Seite von Dropbox an. Kava bittet um die Berechtigungen account_info.read, files.metadata.read und files.content.read. Sie *erlauben nur das Lesen*, können aber deine ganze Dropbox umfassen und nicht nur den gewählten Ordner, damit du jeden Ordner auswählen kannst. Kava zeigt nur die unterstützten Bücher in diesem Ordner.",
+      "Mit deiner Konto-ID, deinem Kontonamen und der ID deines Home-Namespace hält Kava Verbindungen auseinander. Aus Namen, IDs, Speicherorten, Typen, Größen, Versionen und Änderungen von Dateien und Ordnern entsteht deine Bibliothek. Cover und Bücher kommen direkt von Dropbox auf dein Gerät, nicht über den Entwickler. Kava lädt in deiner Dropbox nichts hoch, ändert oder löscht dort nichts und speichert dort auch keine Leseposition. Teambereiche in Dropbox Business sind nicht enthalten.",
+    ] },
+    { title: "OneDrive", body: [
+      "Auf iPhone und iPad kannst du ein privates Microsoft-Konto verbinden. Geschäfts- und Schulkonten sowie SharePoint sind nicht enthalten. Kava bittet um die Berechtigung Files.Read. Sie *erlaubt nur das Lesen*, kann aber mehr Dateien umfassen als den gewählten Ordner. Kava zeigt nur die unterstützten Bücher in diesem Ordner.",
+      "Kava nutzt deine Konto-ID und deinen Kontonamen sowie Namen, IDs, Speicherorte, Typen, Größen, Versionen und Änderungen von Dateien und Ordnern für dieselben Zwecke wie bei Dropbox. Cover und Bücher kommen direkt von Microsoft auf dein Gerät. Kava lädt in deinem OneDrive nichts hoch, ändert oder löscht dort nichts und speichert dort auch keine Leseposition.",
+      "Die Anmeldewerkzeuge von Microsoft bewahren deine Anmeldung in einem eigenen Bereich von Kava im Schlüsselbund auf. Microsoft kann für Anmeldung, Sicherheit und Betrieb Konto-, Geräte-, Netzwerk- und Diagnosedaten verarbeiten, wie es in der Datenschutzerklärung von Microsoft steht. Der Entwickler erhält weder deine Anmeldetokens noch deine Bücher.",
+    ] },
+    { title: "Google Drive (nicht mehr unterstützt)", body: [
+      "Kava verbindet sich nicht mehr mit Google Drive und bittet nicht um Zugriff auf ein Google-Konto. Bücher, die du über die App „Dateien“ aus Google Drive importierst, werden wie alle anderen importierten Dateien behandelt.",
+      "Frühere Versionen konnten sich mit der reinen Leseberechtigung drive.readonly verbinden. Bibliotheksinfos und Downloads aus dieser Zeit können auf deinem Gerät bleiben, bis du sie entfernst oder die App löschst. Die Nutzung und Übertragung von Informationen, die Kava über Google APIs erhalten hat, entspricht der [Nutzerdatenrichtlinie für Google API-Dienste](googleUserData), einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Diese Informationen werden nicht verkauft, nicht für Werbung genutzt und nicht zum Trainieren allgemeiner KI-Modelle verwendet.",
+    ] },
+    { title: "Buchinfos von anderen Diensten", body: [
+      "Um Infos und Cover zu deinen Büchern zu finden, sendet Kava Buchtitel, Suchbegriffe oder Serien-IDs von MangaUpdates an MangaUpdates. Dazu gehören auch Titel aus verbundenen Bibliotheken. Das ist von Anfang an eingeschaltet. Du kannst es jederzeit unter Einstellungen › Erweiterte Einstellungen › Externe Metadatensuche ausschalten, auch bevor du eine Bibliothek verbindest.",
+      "Verknüpfst du ein Werk selbst, sendet Kava deine Suche an den gewählten Dienst, MangaUpdates oder Open Library, auch wenn die automatische Suche aus ist. Aktualisierst du eine Verknüpfung mit Open Library, wird die Werk-ID dorthin gesendet. Automatisch nutzt Kava Open Library nie.",
+      "Schaltest du „Mit alternativen Titeln suchen“ ein, sendet Kava Titel auch an Wikipedia, um den englischen Titel zu finden. Das ist anfangs ausgeschaltet.",
+      "Der Inhalt deiner Bücher, deine Passwörter und deine Anmeldedaten werden *nicht an diese Dienste gesendet*. Sie und die Anbieter der Coverbilder können Verbindungsdaten wie deine IP-Adresse sehen. Frühere Versionen von Kava nutzen AniList statt MangaUpdates.",
+    ] },
+    { title: "iCloud und Backups", body: [
+      "Wenn du eine iCloud-Bibliothek nutzt oder die iCloud-Bibliothekssynchronisierung einschaltest, speichert Apples iCloud je nach Funktion die Dateien dieser Bibliothek oder deine Bibliotheksinfos und deinen Lesestand samt Lesezeichen und Markierungen. Eine Verbindung mit Dropbox oder OneDrive schaltet das nicht ein, und deren Anmeldedaten werden nicht synchronisiert. Für iCloud gelten die Richtlinien von Apple.",
+      "Andere Daten der App können je nach Einstellung im Backup deines Geräts enthalten sein. Zum Lesen heruntergeladene Bücher gehören nicht dazu.",
+    ] },
+    { title: "Käufe", body: ["Kava Pro wird über Apples App Store gekauft und wiederhergestellt. Kava prüft, ob du es hast, um die Pro-Funktionen freizuschalten. Der Entwickler erhält deine Zahlungsdaten nicht."] },
+    { title: "Deine Daten löschen", body: [
+      ["*Eine Verbindung:* Öffne sie unter Einstellungen › Verbindungen und tippe auf „Trennen“.", "*Einen Download:* Wähle im Menü des Buchs „Download löschen“.", "*Ein importiertes Buch:* Wähle im Menü des Buchs „Dateien verwalten“.", "*Cover:* Tippe unter Einstellungen › Cache-Einstellungen auf „Covercache leeren“."],
+      "Bibliotheksinfos, Leseverlauf und Downloads bleiben auf deinem Gerät, solange die App sie braucht oder bis du sie löschst. Trennst du eine Verbindung, bleiben deine Downloads erhalten. Entfernst du die letzte Verbindung eines Dropbox- oder OneDrive-Kontos, wird auch dessen Anmeldung vom Gerät entfernt. Löschst du einen Download, bleibt das Original auf deinem Server, in Dropbox oder in OneDrive unverändert.",
+      "Löschst du die App, verschwinden ihre Dateien und Einstellungen vom Gerät. Einträge im Schlüsselbund, Backups und Daten in iCloud oder bei verbundenen Diensten können bleiben. Du verwaltest sie in den Einstellungen des Geräts oder des Dienstes. Für Daten auf einem Server wende dich an dessen Betreiber. Der Entwickler kann Dateien auf deinem Gerät oder in deinen Konten weder öffnen noch löschen.",
+    ] },
+    { title: "Zugriff widerrufen", body: [
+      "Trennst du eine Verbindung in Kava, bleibt die Berechtigung beim Anbieter bestehen. Dort kannst du sie in deinem Konto widerrufen:",
+      ["[Verbundene Apps bei Dropbox](dropboxAccess)", "[App-Berechtigungen bei Microsoft](microsoftAccess)", "[Verbindungen des Google-Kontos](googleAccess), falls du früher Google Drive genutzt hast"],
+      "Danach kann Kava deine Dateien dort nicht mehr lesen. Bereits heruntergeladene Bücher bleiben auf deinem Gerät, bis du sie löschst.",
+    ] },
+    { title: "Kontakt", body: [
+      "Bei Fragen zum Datenschutz, oder wenn du deine Nachrichten an uns einsehen, berichtigen oder löschen lassen willst, schreib an:",
+      "@",
+      "Wir erhalten deine E-Mail-Adresse, deine Nachricht und alle Anhänge und nutzen sie, um dir zu antworten und das Problem zu lösen. Die E-Mail läuft über deinen Maildienst und unser Gmail-Konto. Wir bewahren sie so lange auf, wie es für den Support nötig ist, und löschen sie auf Wunsch, sofern wir sie nicht gesetzlich aufbewahren müssen. Bitte schick keine Passwörter, Anmeldecodes, API-Schlüssel, privaten Downloadlinks oder Bücher. Eine Nachricht an uns gibt uns keinen Zugriff auf deine Bibliothek.",
+    ] },
+    { title: "Andere Dienste und diese Website", body: [
+      "Kava wird unabhängig entwickelt und ist nicht mit Google, Microsoft oder Dropbox verbunden. Apple, MangaUpdates, Open Library, AniList, Wikipedia, Mailanbieter und die von dir verbundenen Dienste haben eigene Datenschutzerklärungen, darunter:",
+      ["[Datenschutzerklärung von Dropbox](dropboxPrivacy)", "[Datenschutzerklärung von Microsoft](microsoftPrivacy)", "[Datenschutzerklärung von Google](googlePrivacy)"],
+      "Der Hoster dieser Website kann übliche Anfragedaten wie deine IP-Adresse verarbeiten, um die Seiten auszuliefern und zu schützen.",
+    ] },
+    { title: "Änderungen", body: ["Ändert sich, wie Kava mit Daten umgeht, aktualisieren wir diese Seite und ihr Gültigkeitsdatum."] },
   ],
-  referencesLabel: "Links zum Datenschutz",
-  referenceLinks: {
-    googleUserData: "Nutzerdatenrichtlinie für Google API-Dienste und eingeschränkte Nutzung",
-    google: "Datenschutzerklärung von Google",
-    microsoft: "Datenschutzerklärung von Microsoft",
-    dropbox: "Datenschutzerklärung von Dropbox",
-  },
 };
